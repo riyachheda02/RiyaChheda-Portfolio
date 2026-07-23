@@ -1,0 +1,164 @@
+import React, { useState } from 'react';
+import './Home.css';
+
+const projects = [
+  { 
+    id: 'studio-mega', 
+    lines: ['ABOUT','ME'], 
+    comment: ['Spoiler  ']
+  },
+  { 
+    id: 'the-brigade', 
+    lines: ['FEATURE','WORK'] ,
+    comment: ['No',' Bugs*  ']
+  },
+  { 
+    id: 'push', 
+    lines: ['PLAYBROUND'], 
+    comment: ['Click',' Me  ']
+  },
+  { 
+    id: 'onyx-maps', 
+    lines: ['VIEW', 'RESUME'], 
+    comment: ['Hire ','Me?  ']
+  },
+  { 
+    id: 'icon-moto-sports', 
+    lines: ['CONTACT'], 
+    comment: ['Still',' Here  '] 
+  },
+];
+
+function Home() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  return (
+    <div className="page-wrapper">
+      {/* ══ Mobile-only Header (Logo + Hamburger) ══ */}
+      <header className="mobile-header">
+        <div className="mobile-logo">
+          <h1>
+            RIYA<br />
+            CHHEDA<br />
+           
+          </h1>
+        </div>
+        <button
+          className={`hamburger ${menuOpen ? 'is-open' : ''}`}
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle Menu"
+        >
+          <span className="bar"></span>
+          <span className="bar"></span>
+          <span className="bar"></span>
+        </button>
+      </header>
+
+      {/* ══ Mobile-only Slide Drawer ══ */}
+      <div className={`mobile-drawer ${menuOpen ? 'is-open' : ''}`}>
+        <div className="drawer-content">
+          <div className="drawer-info">
+            <p className="drawer-label">Web Developer</p>
+            <p>Portland Oregon</p>
+            <a href="mailto:hello@vanholtz.co" className="bold-link">
+              hello@vanholtz.co
+            </a>
+          </div>
+          <div className="drawer-links">
+            <a href="#"><span>01</span> about</a>
+            <a href="#"><span>02</span> journal</a>
+            <a href="#"><span>03</span> twitter</a>
+            <a href="#"><span>04</span> instagram</a>
+            <a href="#"><span>05</span> linkedin</a>
+          </div>
+          <div className="drawer-credit">
+            <p>design</p>
+            <p className="bold-text">feint</p>
+          </div>
+        </div>
+      </div>
+
+      {/* ══ SCROLLABLE: Project names ══ */}
+      <main className="projects-container">
+        {projects.map(({ id, lines, comment }) => (
+          <div 
+            className="project-item" 
+            key={id}
+            onClick={() => window.location.hash = `#/work/${id}`}
+          >
+            <div className="year-slash">
+              {comment.map((line, idx) => (
+                <React.Fragment key={idx}>
+                  {line}
+                  {idx < comment.length - 1 && <br />}
+                </React.Fragment>
+              ))}
+              <div className="slash"></div>
+            </div>
+            <h2 className="project-title">
+              {lines.map((line, idx) => (
+                <React.Fragment key={idx}>
+                  {line}
+                  {idx < lines.length - 1 && <br />}
+                </React.Fragment>
+              ))}
+            </h2>
+          </div>
+        ))}
+      </main>
+
+      {/* ══ FIXED: Logo & Footer Overlay (Desktop only) ══ */}
+      <div className="bottom-overlay">
+        <div className="logo-container">
+          <h1 className="logo">
+            RIYA<br />
+            CHHEDA<br />
+            
+          </h1>
+        </div>
+
+        <footer className="footer-bar">
+          <div className="footer-left">
+            <div className="info-column">
+              <p>Web Developer</p>
+            </div>
+            <div className="info-column">
+              <p>Portland Oregon</p>
+              <a href="mailto:hello@vanholtz.co" className="bold-link">
+                hello@vanholtz.co
+              </a>
+            </div>
+            <div className="info-column links">
+              <a href="#">
+                <span>01</span> about
+              </a>
+              <a href="#">
+                <span>02</span> journal
+              </a>
+            </div>
+          </div>
+
+          <div className="footer-right">
+            <div className="social-col">
+              <a href="#">
+                <span>03</span> twitter
+              </a>
+              <a href="#">
+                <span>04</span> instagram
+              </a>
+              <a href="#">
+                <span>05</span> linkedin
+              </a>
+            </div>
+            <div className="design-credit">
+              <p>design</p>
+              <p className="bold-text">feint</p>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+  );
+}
+
+export default Home;
