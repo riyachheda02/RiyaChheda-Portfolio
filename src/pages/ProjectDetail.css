@@ -5,7 +5,8 @@
   display: flex;
   flex-direction: column;
   color: #fff;
-  background-color: #3f00ff; /* Keep same purple bg */
+  background-color: var(--theme-color); /* Keep same purple bg */
+  transition: background-color 0.8s cubic-bezier(0.16, 1, 0.3, 1);
   animation: fadeIn 0.4s ease-out;
 }
 

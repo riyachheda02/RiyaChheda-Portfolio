@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import './Home.css';
+import ThemeSwitcher from '../components/ThemeSwitcher.jsx';
 
 const projects = [
   { 
@@ -29,7 +30,7 @@ const projects = [
   },
 ];
 
-function Home() {
+function Home({ activeColor, onColorSelect }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
@@ -57,6 +58,7 @@ function Home() {
       {/* ══ Mobile-only Slide Drawer ══ */}
       <div className={`mobile-drawer ${menuOpen ? 'is-open' : ''}`}>
         <div className="drawer-content">
+          <ThemeSwitcher activeColor={activeColor} onColorSelect={onColorSelect} />
           <div className="drawer-info">
             <p className="drawer-label">Web Developer</p>
             <p>Portland Oregon</p>
