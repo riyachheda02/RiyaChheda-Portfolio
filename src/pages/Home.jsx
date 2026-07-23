@@ -15,7 +15,7 @@ const projects = [
   },
   { 
     id: 'push', 
-    lines: ['PLAYBROUND'], 
+    lines: ['PLAYGROUND'], 
     comment: ['Click',' Me  ']
   },
   { 
@@ -67,7 +67,7 @@ function Home({ activeColor, onColorSelect }) {
             </a>
           </div>
           <div className="drawer-links">
-            <a href="#"><span>01</span> about</a>
+            <a href="#/about"><span>01</span> about</a>
             <a href="#"><span>02</span> journal</a>
             <a href="#"><span>03</span> twitter</a>
             <a href="#"><span>04</span> instagram</a>
@@ -86,7 +86,9 @@ function Home({ activeColor, onColorSelect }) {
           <div 
             className="project-item" 
             key={id}
-            onClick={() => window.location.hash = `#/work/${id}`}
+            onClick={() => {
+              window.location.hash = id === 'studio-mega' ? '#/about' : '#/';
+            }}
           >
             <div className="year-slash">
               {comment.map((line, idx) => (
@@ -131,7 +133,7 @@ function Home({ activeColor, onColorSelect }) {
               </a>
             </div>
             <div className="info-column links">
-              <a href="#">
+              <a href="#/about">
                 <span>01</span> about
               </a>
               <a href="#">

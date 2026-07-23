@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import './App.css';
 import Home from './pages/Home.jsx';
-import ProjectDetail from './pages/ProjectDetail.jsx';
+import About from './pages/About.jsx';
 import ThemeSwitcher from './components/ThemeSwitcher.jsx';
 
 function App() {
@@ -32,23 +32,16 @@ function App() {
   };
 
   const getRouteComponent = () => {
-    if (currentRoute.startsWith('#/work/')) {
-      const projectId = currentRoute.replace('#/work/', '');
-      return <ProjectDetail projectId={projectId} />;
+    if (currentRoute === '#/about') {
+      return <About />;
     }
     return <Home />;
   };
 
   return (
     <>
-      {currentRoute.startsWith('#/work/') ? (
-        <>
-          {getRouteComponent()}
-          <ThemeSwitcher 
-            activeColor={activeColor} 
-            onColorSelect={handleColorSelect} 
-          />
-        </>
+      {currentRoute === '#/about' ? (
+        <About />
       ) : (
         <>
           <Home activeColor={activeColor} onColorSelect={handleColorSelect} />
