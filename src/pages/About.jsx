@@ -1,8 +1,11 @@
 import './About.css';
 import selfPhoto from '../assets/selfPhoto.png';
-import quoteImage from '../assets/quote.jpeg';
+import baggageImage from '../assets/baggage.jpeg';
+import { useState } from 'react';
 
 function About() {
+	const [showMore, setShowMore] = useState(false);
+
 	return (
 		<main className="about-page">
 			<header className="about-header">
@@ -29,10 +32,21 @@ function About() {
 If you came here for the professional introduction... that's it.
 If you're curious about the human behind the portfolio, here's the rest of the story. :)</i>
 </p>
-<br></br>
-
-
-
+						<button
+							className="read-more-button"
+							type="button"
+							onClick={() => setShowMore((isVisible) => !isVisible)}
+							aria-expanded={showMore}
+							aria-controls="about-story-details"
+						>
+							{showMore ? 'Read less' : 'Read more'}
+						</button>
+						<div
+							id="about-story-details"
+							className={`story-details ${showMore ? 'is-open' : ''}`}
+							aria-hidden={!showMore}
+						>
+						
 
 						<p>
 							<b>A little about me.</b>
@@ -72,10 +86,21 @@ One day, I'd love to work at Google(*Manifesting*). And if life decides to surpr
 Until then, you'll probably find me building something, learning something new... or wondering why my code worked yesterday but not today.
 
 						</p>
+						</div>
 					</div>
 				</div>
 			</section>
 
+<section className="about-quote" aria-label="Technical skills">
+							<div className="quote-heading">
+								<h2>I carry some baggage of </h2>
+								<h2><i>
+									        *technical skills*</i></h2>
+							</div>
+							<figure className="quote-image-frame">
+								<img src={baggageImage} alt="A suitcase filled with technical skills" className="quote-image" />
+							</figure>
+						</section>
 	
 
 			<footer className="about-footer">

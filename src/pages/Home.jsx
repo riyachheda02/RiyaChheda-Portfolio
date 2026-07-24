@@ -61,15 +61,15 @@ function Home({ activeColor, onColorSelect }) {
           <ThemeSwitcher activeColor={activeColor} onColorSelect={onColorSelect} />
           <div className="drawer-info">
             <p className="drawer-label">Web Developer</p>
-            <p>Portland Oregon</p>
-            <a href="mailto:hello@vanholtz.co" className="bold-link">
-              hello@vanholtz.co
+            <p> Mumbai, India </p>
+            <a href="mailto:whyriyachheda@gmail.com" className="bold-link">
+             whyriyachheda@gmail.com
             </a>
           </div>
           <div className="drawer-links">
             <a href="#/about"><span>01</span> about</a>
             <a href="#"><span>02</span> journal</a>
-            <a href="#"><span>03</span> twitter</a>
+            <a href="#"><span>03</span> pinterest</a>
             <a href="#"><span>04</span> instagram</a>
             <a href="#"><span>05</span> linkedin</a>
           </div>
@@ -127,9 +127,9 @@ function Home({ activeColor, onColorSelect }) {
               <p>Web Developer</p>
             </div>
             <div className="info-column">
-              <p>Portland Oregon</p>
-              <a href="mailto:hello@vanholtz.co" className="bold-link">
-                hello@vanholtz.co
+              <p> Mumbai, India</p>
+              <a href="mailto:whyriyachheda@gmail.com" className="bold-link">
+                whyriyachheda@gmail.com
               </a>
             </div>
             <div className="info-column links">
@@ -145,7 +145,7 @@ function Home({ activeColor, onColorSelect }) {
           <div className="footer-right">
             <div className="social-col">
               <a href="#">
-                <span>03</span> twitter
+                <span>03</span> pinterest
               </a>
               <a href="#">
                 <span>04</span> instagram
