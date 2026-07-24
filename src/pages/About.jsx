@@ -1,6 +1,7 @@
 import './About.css';
 import selfPhoto from '../assets/selfPhoto.png';
 import baggageImage from '../assets/baggage.jpeg';
+import skillsImage from '../assets/skills.png';
 import { useState } from 'react';
 
 function About() {
@@ -101,10 +102,35 @@ Until then, you'll probably find me building something, learning something new..
 								<img src={baggageImage} alt="A suitcase filled with technical skills" className="quote-image" />
 							</figure>
 						</section>
-	
+
+						<section className="journey-section" aria-labelledby="journey-heading">
+							<p className="journey-label">The journey so far</p>
+							{/* <h2 id="journey-heading">Learning, growing, becoming.</h2> */}
+							<div className="journey-timeline">
+								<article className="journey-step">
+									<span className="journey-year">2011 - 2023</span>
+									<div>
+										<h3>Mahindra Academy</h3>
+										{/* <p>School years where curiosity, creativity, and a love for making things first took shape.</p> */}
+									</div>
+								</article>
+								<article className="journey-step">
+									<span className="journey-year">2023 - 2026</span>
+									<div>
+										<h3>Thakur Polytechnic</h3>
+										<p>Diploma in Computer Engineering</p>
+									</div>
+								</article>
+							</div>
+							<br></br>
+							<figure className="skills-image-frame">
+								<img src={skillsImage} alt="Creative skills and strengths brought to every project" className="skills-image" />
+							</figure>
+						</section>
+			<p className="about-goodbye"><i>Now byee...</i></p>
 
 			<footer className="about-footer">
-				<a href="#/">Back to work</a>
+				<a href="#/">Back to Home</a>
 				<span>Riya Chheda / About</span>
 			</footer>
 		</main>
