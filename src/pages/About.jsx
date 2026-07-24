@@ -15,18 +15,30 @@ function About() {
 			<section className="about-portrait-section">
 				<figure className="about-portrait-frame">
 					<img src={selfPhoto} alt="Riya Chheda" className="about-portrait" />
-					<figcaption>Riya Chheda / 2026</figcaption>
+					<figcaption>Built different™</figcaption>
 				</figure>
 			</section>
 
 			<section className="about-story" aria-label="About Riya">
 				<div className="story-copy">
 					<div className="story-body">
-						<p>
-							Most people assume I enjoy coding the most. I don't.</p>
-                            
 <p>
-What I actually enjoy is figuring out how something should work. Breaking an idea into features, connecting all the moving parts, designing the flow, and then slowly turning that mess of notes into a working application. Coding is just one part of that process the fun begins much earlier.</p>
+	Hii...<i>I'm Riya</i>, a Computer Engineering student passionate about building thoughtful software and turning ideas into real products. I enjoy backend development, application architecture, and designing systems that are functional, scalable, and user-focused. I'm always looking for opportunities to learn, experiment, and build something better than I did yesterday.
+</p>
+<p><i>
+If you came here for the professional introduction... that's it.
+If you're curious about the human behind the portfolio, here's the rest of the story. :)</i>
+</p>
+<br></br>
+
+
+
+
+						<p>
+							<b>A little about me.</b>
+</p>
+                            
+<p>Somewhere along the way, I realized my favorite part of software wasn't the finished application it was the process of building it. Breaking an idea into features, connecting all the moving parts, designing the flow, and then slowly turning that mess of notes into a working application. Coding is just one part of that process the fun begins much earlier.</p>
 <p>
 
 Computer Engineering wasn't a childhood dream, though. If you had asked my younger self, I probably would've said I wanted to become an animator. I spent more time drawing, watching anime, reading manga and Webtoons, making random crafts, and creating things than doing... well, anything productive. (Sleeping also deserves an honorable mention.)</p>
@@ -64,16 +76,7 @@ Until then, you'll probably find me building something, learning something new..
 				</div>
 			</section>
 
-			<section className="about-quote" aria-labelledby="quote-title">
-				<div className="quote-heading">
-					<p className="section-number">02 — keep going</p>
-					
-				</div>
-				<figure className="quote-image-frame">
-					<img src={quoteImage} alt="A still from an animated film with a quote about freedom" className="quote-image" />
-					<figcaption>Even so, we know nothing of the future.</figcaption>
-				</figure>
-			</section>
+	
 
 			<footer className="about-footer">
 				<a href="#/">Back to work</a>
