@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import './App.css';
 import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
+import Contact from './pages/Contact.jsx';
 import ThemeSwitcher from './components/ThemeSwitcher.jsx';
 
 function App() {
@@ -42,6 +43,8 @@ function App() {
     <>
       {currentRoute === '#/about' ? (
         <About />
+      ) : currentRoute === '#/contact' ? (
+        <Contact />
       ) : (
         <>
           <Home activeColor={activeColor} onColorSelect={handleColorSelect} />

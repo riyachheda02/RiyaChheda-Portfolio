@@ -87,7 +87,13 @@ function Home({ activeColor, onColorSelect }) {
             className="project-item" 
             key={id}
             onClick={() => {
-              window.location.hash = id === 'studio-mega' ? '#/about' : '#/';
+              if (id === 'studio-mega') {
+                window.location.hash = '#/about';
+              } else if (id === 'icon-moto-sports') {
+                window.location.hash = '#/contact';
+              } else {
+                window.location.hash = '#/';
+              }
             }}
           >
             <div className="year-slash">
