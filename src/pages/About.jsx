@@ -81,7 +81,7 @@ Outside of tech, you'll usually find me watching anime, reading books, manga or 
 Right now, I'm still learning. The future honestly scares me a little, and strangely enough, that's what keeps me moving. I want to build better products, become a better engineer than I was yesterday, and keep exploring everything that catches my curiosity.
 </p>
 <p>
-One day, I'd love to work at Google(*Manifesting*). And if life decides to surprise me, maybe I'll also publish the novel—or Webtoon—that has been living in my notes for years.
+One day, I'd love to work at Google<i>(*Manifesting*)</i>. And if life decides to surprise me, maybe I'll also publish the novel—or Webtoon—that has been living in my notes for years.
 </p>
 <p>
 Until then, you'll probably find me building something, learning something new... or wondering why my code worked yesterday but not today.

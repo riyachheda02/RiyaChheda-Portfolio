@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import './Contact.css';
+import cursorMeme from '../assets/cursor meme.jpeg';
 import emailcard from '../assets/emailcard.png';
 import githubcard from '../assets/githubcard.jpeg';
 import instacard from '../assets/instacard.jpeg';
@@ -66,6 +67,24 @@ const connectCards = [
 
 function Contact() {
   const [flippedCards, setFlippedCards] = useState({});
+  const [cursorPos, setCursorPos] = useState({ x: -200, y: -200 });
+  const [cursorVisible, setCursorVisible] = useState(false);
+  const pageRef = useRef(null);
+
+  const handleMouseMove = useCallback((e) => {
+    setCursorPos({ x: e.clientX, y: e.clientY });
+  }, []);
+
+  useEffect(() => {
+    const page = pageRef.current;
+    if (!page) return;
+    page.addEventListener('mousemove', handleMouseMove);
+    page.addEventListener('mouseleave', () => setCursorVisible(false));
+    page.addEventListener('mouseenter', () => setCursorVisible(true));
+    return () => {
+      page.removeEventListener('mousemove', handleMouseMove);
+    };
+  }, [handleMouseMove]);
 
   const handleCardClick = (e, cardName) => {
     if (window.innerWidth <= 640) {
@@ -84,7 +103,18 @@ function Contact() {
   };
 
   return (
-    <main className="contact-page">
+    <main className="contact-page" ref={pageRef}>
+      {/* Floating cursor meme follower */}
+      <img
+        src={cursorMeme}
+        alt=""
+        aria-hidden="true"
+        className={`cursor-meme-follower${cursorVisible ? ' cursor-meme-visible' : ''}`}
+        style={{
+          left: cursorPos.x,
+          top: cursorPos.y,
+        }}
+      />
       <header className="contact-header">
         <a className="contact-mark" href="#/" aria-label="Return home">
           RIYA CHHEDA
@@ -97,9 +127,16 @@ function Contact() {
           <div className="contact-intro">
             <h1>Let's connect</h1>
             <p className="contact-caption contact-caption-desktop">hover on card to reveal info</p>
+            <p className="contact-caption contact-caption-mobile">click to reveal card</p>
           </div>
 
-          <div className="contact-grid" role="list" aria-label="Contact cards">
+          <div
+            className="contact-grid"
+            role="list"
+            aria-label="Contact cards"
+            onMouseEnter={() => setCursorVisible(false)}
+            onMouseLeave={() => setCursorVisible(true)}
+          >
             {connectCards.map((card) => (
               <div
                 className={`contact-card ${flippedCards[card.name] ? 'is-flipped' : ''}`}

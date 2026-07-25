@@ -4,10 +4,45 @@
   background: #000000;
   color: #f2eee7;
   font-family: Georgia, 'Times New Roman', serif;
-  cursor: url('../assets/cursor%20meme.jpeg'), auto;
+  cursor: none;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  position: relative;
+}
+
+/* Floating cursor meme follower */
+.cursor-meme-follower {
+  position: fixed;
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 2px;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  z-index: 9999;
+  user-select: none;
+}
+
+.cursor-meme-visible {
+  opacity: 1;
+}
+
+/* Restore normal cursor on all text / interactive elements */
+.contact-page a,
+.contact-page p,
+.contact-page h1,
+.contact-page span,
+.contact-page footer,
+.contact-page header,
+.contact-page .contact-mark,
+.contact-page .contact-message,
+.contact-page .contact-caption,
+.contact-page .contact-page-label,
+.contact-page .contact-footer {
+  cursor: auto;
 }
 
 .contact-header,
@@ -51,7 +86,7 @@
   border-radius: 28px;
   padding: 40px 32px;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
-  cursor: auto;
+  cursor: none;
 }
 
 .contact-intro {
@@ -77,14 +112,12 @@
   text-transform: uppercase;
 }
 
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-  justify-items: center;
-  align-items: center;
-  margin-bottom: 24px;
-  width: 100%;
+.contact-caption-mobile {
+  display: none;
+}
+
+.contact-caption-desktop {
+  display: block;
 }
 
 .contact-card {
@@ -93,6 +126,17 @@
   aspect-ratio: 1 / 1;
   perspective: 1400px;
   display: block;
+  cursor: pointer;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  justify-items: center;
+  align-items: center;
+  margin-bottom: 24px;
+  width: 100%;
   cursor: pointer;
 }
 
@@ -228,5 +272,33 @@
 
   .contact-message {
     font-size: 12px;
+  }
+}
+
+/* Mobile: disable custom cursor, restore native cursor everywhere */
+@media (max-width: 640px) {
+
+  .contact-page,
+  .contact-page *,
+  .contact-page a,
+  .contact-page p,
+  .contact-page h1,
+  .contact-page span,
+  .contact-page footer,
+  .contact-page header {
+    cursor: auto !important;
+  }
+
+  .cursor-meme-follower {
+    display: none !important;
+  }
+
+  /* Swap caption text on mobile */
+  .contact-caption-desktop {
+    display: none;
+  }
+
+  .contact-caption-mobile {
+    display: block;
   }
 }
