@@ -4,6 +4,7 @@ import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
 import Contact from './pages/Contact.jsx';
 import Playground from './pages/Playground.jsx';
+import Work from './pages/Work.jsx';
 import ThemeSwitcher from './components/ThemeSwitcher.jsx';
 
 function App() {
@@ -48,6 +49,8 @@ function App() {
         <Contact />
       ) : currentRoute === '#/playground' ? (
         <Playground />
+      ) : currentRoute === '#/work' ? (
+        <Work />
       ) : (
         <>
           <Home activeColor={activeColor} onColorSelect={handleColorSelect} />

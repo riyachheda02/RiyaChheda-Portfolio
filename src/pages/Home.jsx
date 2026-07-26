@@ -90,6 +90,8 @@ function Home({ activeColor, onColorSelect }) {
             onClick={() => {
               if (id === 'studio-mega') {
                 window.location.hash = '#/about';
+              } else if (id === 'the-brigade') {
+                window.location.hash = '#/work';
               } else if (id === 'icon-moto-sports') {
                 window.location.hash = '#/contact';
               } else if (id === 'push') {
