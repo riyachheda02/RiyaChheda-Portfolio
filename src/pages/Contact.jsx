@@ -125,6 +125,7 @@ function Contact() {
       <section className="contact-center">
         <div className="contact-card-shell">
           <div className="contact-intro">
+            <p className="contact-message">Still Here...?</p>
             <h1>Let's connect</h1>
             <p className="contact-caption contact-caption-desktop">hover on card to reveal info</p>
             <p className="contact-caption contact-caption-mobile">click to reveal card</p>
