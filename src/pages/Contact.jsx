@@ -13,7 +13,7 @@ const connectCards = [
     name: 'GitHub',
     tag: 'Code',
     label: 'Open GitHub',
-    href: 'https://github.com/',
+    href: 'https://github.com/riyachheda02',
     image: githubcard,
     bgColor: '#24292e',
     message: 'Hurray! You found my GitHub',
@@ -22,7 +22,7 @@ const connectCards = [
     name: 'LinkedIn',
     tag: 'Network',
     label: 'Open LinkedIn',
-    href: 'https://www.linkedin.com/',
+    href: 'https://www.linkedin.com/in/riya-chheda-7b8263351/',
     image: linkedincard,
     bgColor: '#0a66c2',
     message: 'Hurray! You found my LinkedIn',
@@ -31,7 +31,7 @@ const connectCards = [
     name: 'Instagram',
     tag: 'Visuals',
     label: 'Open Instagram',
-    href: 'https://www.instagram.com/',
+    href: 'https://www.instagram.com/_picture_perfect_02_/',
     image: instacard,
     bgColor: '#e4405f',
     message: 'Hurray! You found my Instagram',
@@ -40,7 +40,7 @@ const connectCards = [
     name: 'Pinterest',
     tag: 'Ideas',
     label: 'Open Pinterest',
-    href: 'https://www.pinterest.com/',
+    href: 'https://in.pinterest.com/ric0207050/',
     image: pinterestcard,
     bgColor: '#e60023',
     message: 'Hurray! You found my Pinterest',
@@ -49,7 +49,7 @@ const connectCards = [
     name: 'Twitter',
     tag: 'Updates',
     label: 'Open Twitter',
-    href: 'https://x.com/',
+    href: 'https://x.com/riyachheda02',
     image: twittercard,
     bgColor: '#000000',
     message: 'Hurray! You found my Twitter',
@@ -121,7 +121,7 @@ function Contact() {
         </a>
         <p className="contact-page-label">CONTACT / 05</p>
       </header>
-
+<section className="meme-only">
       <section className="contact-center">
         <div className="contact-card-shell">
           <div className="contact-intro">
@@ -174,7 +174,7 @@ function Contact() {
           </p>
         </div>
       </section>
-
+</section>
       <footer className="contact-footer">
         <a href="#/">Back to Home</a>
         <span>Riya Chheda / Contact</span>

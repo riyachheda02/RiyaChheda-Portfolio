@@ -150,13 +150,13 @@ function Home({ activeColor, onColorSelect }) {
 
           <div className="footer-right">
             <div className="social-col">
-              <a href="#">
+              <a href="https://in.pinterest.com/ric0207050/">
                 <span>03</span> pinterest
               </a>
-              <a href="#">
+              <a href="https://www.instagram.com/_picture_perfect_02_/">
                 <span>04</span> instagram
               </a>
-              <a href="#">
+              <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/">
                 <span>05</span> linkedin
               </a>
             </div>
