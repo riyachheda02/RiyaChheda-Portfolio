@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import './Home.css';
 import ThemeSwitcher from '../components/ThemeSwitcher.jsx';
+import resumePdf from '../assets/Riya_Chheda_FlowCV_Resume_2026-06-03.pdf';
 
 const projects = [
   { 
@@ -69,9 +70,9 @@ function Home({ activeColor, onColorSelect }) {
           <div className="drawer-links">
             <a href="#/about"><span>01</span> about</a>
             <a href="#"><span>02</span> journal</a>
-            <a href="#"><span>03</span> pinterest</a>
-            <a href="#"><span>04</span> instagram</a>
-            <a href="#"><span>05</span> linkedin</a>
+            <a href="https://in.pinterest.com/ric0207050/" target="_blank" rel="noreferrer"><span>03</span> pinterest</a>
+            <a href="https://www.instagram.com/_picture_perfect_02_/" target="_blank" rel="noreferrer"><span>04</span> instagram</a>
+            <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/" target="_blank" rel="noreferrer"><span>05</span> linkedin</a>
           </div>
           <div className="drawer-credit">
             <p>design</p>
@@ -91,6 +92,10 @@ function Home({ activeColor, onColorSelect }) {
                 window.location.hash = '#/about';
               } else if (id === 'icon-moto-sports') {
                 window.location.hash = '#/contact';
+              } else if (id === 'push') {
+                window.location.hash = '#/playground';
+              } else if (id === 'onyx-maps') {
+                window.open(resumePdf, '_blank');
               } else {
                 window.location.hash = '#/';
               }
@@ -150,13 +155,13 @@ function Home({ activeColor, onColorSelect }) {
 
           <div className="footer-right">
             <div className="social-col">
-              <a href="https://in.pinterest.com/ric0207050/">
+              <a href="https://in.pinterest.com/ric0207050/" target="_blank" rel="noreferrer">
                 <span>03</span> pinterest
               </a>
-              <a href="https://www.instagram.com/_picture_perfect_02_/">
+              <a href="https://www.instagram.com/_picture_perfect_02_/" target="_blank" rel="noreferrer">
                 <span>04</span> instagram
               </a>
-              <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/">
+              <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/" target="_blank" rel="noreferrer">
                 <span>05</span> linkedin
               </a>
             </div>

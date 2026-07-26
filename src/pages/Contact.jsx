@@ -86,13 +86,18 @@ function Contact() {
     };
   }, [handleMouseMove]);
 
-  const handleCardClick = (e, cardName) => {
+  const handleCardClick = (e, cardName, href) => {
     if (window.innerWidth <= 640) {
-      e.preventDefault();
-      setFlippedCards(prev => ({
-        ...prev,
-        [cardName]: !prev[cardName]
-      }));
+      if (flippedCards[cardName]) {
+        // Already flipped — navigate to the link
+        window.open(href, '_blank', 'noreferrer');
+      } else {
+        e.preventDefault();
+        setFlippedCards(prev => ({
+          ...prev,
+          [cardName]: true
+        }));
+      }
     }
   };
 
@@ -104,7 +109,14 @@ function Contact() {
 
   return (
     <main className="contact-page" ref={pageRef}>
-      {/* Floating cursor meme follower */}
+      <header className="contact-header">
+        <a className="contact-mark" href="#/" aria-label="Return home">
+          RIYA CHHEDA
+        </a>
+        <p className="contact-page-label">CONTACT / 05</p>
+      </header>
+<section className="meme-only">
+      {/* Floating cursor meme follower — only inside meme-only section */}
       <img
         src={cursorMeme}
         alt=""
@@ -115,13 +127,6 @@ function Contact() {
           top: cursorPos.y,
         }}
       />
-      <header className="contact-header">
-        <a className="contact-mark" href="#/" aria-label="Return home">
-          RIYA CHHEDA
-        </a>
-        <p className="contact-page-label">CONTACT / 05</p>
-      </header>
-<section className="meme-only">
       <section className="contact-center">
         <div className="contact-card-shell">
           <div className="contact-intro">
@@ -143,7 +148,7 @@ function Contact() {
                 className={`contact-card ${flippedCards[card.name] ? 'is-flipped' : ''}`}
                 key={card.name}
                 role="listitem"
-                onClick={(e) => handleCardClick(e, card.name)}
+                onClick={(e) => handleCardClick(e, card.name, card.href)}
               >
                 <a
                   href={card.href}
