@@ -3,7 +3,7 @@ import './ThemeSwitcher.css';
 
 const colorThemes = [
   { value: '#3f00ff', label: 'Classic Blue' },
-  { value: '#1dc100', label: 'Acid Green' },
+  { value: '#ec8282', label: 'Acid Green' },
   { value: '#ffb300', label: 'Warm Gold' },
   { value: '#830c2d', label: 'Velvet Red' },
 ];

@@ -16,7 +16,7 @@ const projects = [
   },
   { 
     id: 'push', 
-    lines: ['PLAYGROUND'], 
+    lines: ['404 ERROR'], 
     comment: ['Click',' Me  ']
   },
   { 
@@ -61,7 +61,7 @@ function Home({ activeColor, onColorSelect }) {
         <div className="drawer-content">
           <ThemeSwitcher activeColor={activeColor} onColorSelect={onColorSelect} />
           <div className="drawer-info">
-            <p className="drawer-label">Web Developer</p>
+            <p className="drawer-label">Software Developer</p>
             <p> Mumbai, India </p>
             <a href="mailto:whyriyachheda@gmail.com" className="bold-link">
              whyriyachheda@gmail.com
@@ -70,7 +70,7 @@ function Home({ activeColor, onColorSelect }) {
           <div className="drawer-links">
             <a href="#/about"><span>01</span> about</a>
             <a href="#"><span>02</span> journal</a>
-            <a href="https://in.pinterest.com/ric0207050/" target="_blank" rel="noreferrer"><span>03</span> pinterest</a>
+            <a href="https://in.pinterest.com/ric0207050/_created/" target="_blank" rel="noreferrer"><span>03</span> pinterest</a>
             <a href="https://www.instagram.com/_picture_perfect_02_/" target="_blank" rel="noreferrer"><span>04</span> instagram</a>
             <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/" target="_blank" rel="noreferrer"><span>05</span> linkedin</a>
           </div>
@@ -135,7 +135,7 @@ function Home({ activeColor, onColorSelect }) {
         <footer className="footer-bar">
           <div className="footer-left">
             <div className="info-column">
-              <p>Web Developer</p>
+              <p>Software Developer</p>
             </div>
             <div className="info-column">
               <p> Mumbai, India</p>
@@ -155,7 +155,7 @@ function Home({ activeColor, onColorSelect }) {
 
           <div className="footer-right">
             <div className="social-col">
-              <a href="https://in.pinterest.com/ric0207050/" target="_blank" rel="noreferrer">
+              <a href="https://in.pinterest.com/ric0207050/_created/" target="_blank" rel="noreferrer">
                 <span>03</span> pinterest
               </a>
               <a href="https://www.instagram.com/_picture_perfect_02_/" target="_blank" rel="noreferrer">

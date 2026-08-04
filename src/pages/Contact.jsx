@@ -40,7 +40,7 @@ const connectCards = [
     name: 'Pinterest',
     tag: 'Ideas',
     label: 'Open Pinterest',
-    href: 'https://in.pinterest.com/ric0207050/',
+    href: 'https://in.pinterest.com/ric0207050/_created/',
     image: pinterestcard,
     bgColor: '#e60023',
     message: 'Hurray! You found my Pinterest',
