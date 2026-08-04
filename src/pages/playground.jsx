@@ -1,5 +1,6 @@
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import './Playground.css';
-
+import favVideo from '../assets/FAVV.mp4';
 // Import all drawings from the drwaing folder
 import drawing1 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.46.43 PM (1).jpeg';
 import drawing2 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.46.43 PM.jpeg';
@@ -22,8 +23,38 @@ const drawings = [
 ];
 
 function Playground() {
+  const [cursorPos, setCursorPos] = useState({ x: -200, y: -200 });
+  const [cursorVisible, setCursorVisible] = useState(false);
+  const pageRef = useRef(null);
+
+  const handleMouseMove = useCallback((e) => {
+    setCursorPos({ x: e.clientX, y: e.clientY });
+  }, []);
+
+  useEffect(() => {
+    const page = pageRef.current;
+    if (!page) return;
+    page.addEventListener('mousemove', handleMouseMove);
+    return () => {
+      page.removeEventListener('mousemove', handleMouseMove);
+    };
+  }, [handleMouseMove]);
+
   return (
-    <main className="playground-page">
+    <main className="playground-page" ref={pageRef}>
+      <video
+        src={favVideo}
+        autoPlay
+        loop
+        muted
+        playsInline
+        aria-hidden="true"
+        className={`favv-follower ${cursorVisible ? 'favv-visible' : ''}`}
+        style={{
+          left: cursorPos.x,
+          top: cursorPos.y,
+        }}
+      />
       <header className="playground-header">
         <a className="playground-mark" href="#/" aria-label="Return home">
           RIYA CHHEDA
@@ -31,15 +62,25 @@ function Playground() {
         <p className="playground-page-label">PLAYGROUND / 03</p>
       </header>
 
-      <section className="playground-hero" aria-label="Playground intro">
-        <p className="playground-kicker">warning: unsupervised creativity ahead</p>
-        <h1 className="playground-title">
-         Things That Make Me, Me
-        </h1>
-        <p className="playground-subtitle">
-         
-        
-        </p>
+      <section className="not-found-hero" aria-label="Playground intro">
+        <div className="not-found-top">
+          <h2>/Page Not Found</h2>
+          <p>Looks like you've taken a wrong turn.</p>
+        </div>
+
+        <div className="not-found-middle">
+          <h1>404.</h1>
+        </div>
+
+        <div className="not-found-bottom">
+          <p 
+            className="blinking-text"
+            onMouseEnter={() => setCursorVisible(true)}
+            onMouseLeave={() => setCursorVisible(false)}
+          >
+            Maybe you were looking for: /// ↘
+          </p>
+        </div>
       </section>
 
       <section className="drawings-section" aria-label="Drawings gallery">
