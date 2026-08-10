@@ -149,8 +149,11 @@ function Home({ activeColor, onColorSelect }) {
               <a href="#/about">
                 <span>01</span> About
               </a>
+              <a href="#/playground">
+                <span>02</span> 404 Error
+              </a>
               <a href="#/work">
-                <span>02</span> Work
+                
               </a>
             </div>
           </div>
