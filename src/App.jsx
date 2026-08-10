@@ -4,6 +4,7 @@ import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
 import Contact from './pages/Contact.jsx';
 import Playground from './pages/Playground.jsx';
+import Work from './pages/Work.jsx';
 import ThemeSwitcher from './components/ThemeSwitcher.jsx';
 
 function App() {
@@ -21,6 +22,11 @@ function App() {
     return () => window.removeEventListener('hashchange', handleHashChange);
   }, []);
 
+  // Hash navigation otherwise preserves the old scroll position between pages.
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+  }, [currentRoute]);
+
   // Update root CSS variable whenever activeColor changes
   useEffect(() => {
     document.documentElement.style.setProperty('--theme-color', activeColor);
@@ -33,13 +39,6 @@ function App() {
     setRipple({ x, y, color: newColor });
   };
 
-  const getRouteComponent = () => {
-    if (currentRoute === '#/about') {
-      return <About />;
-    }
-    return <Home />;
-  };
-
   return (
     <>
       {currentRoute === '#/about' ? (
@@ -48,6 +47,8 @@ function App() {
         <Contact />
       ) : currentRoute === '#/playground' ? (
         <Playground />
+      ) : currentRoute === '#/work' ? (
+        <Work />
       ) : (
         <>
           <Home activeColor={activeColor} onColorSelect={handleColorSelect} />

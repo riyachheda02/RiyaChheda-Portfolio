@@ -1,0 +1,53 @@
+.work-page {
+  min-height: 100vh;
+  padding: 28px 5vw 36px;
+  overflow: hidden;
+  background: #000;
+  color: #f2eee7;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.work-header, .work-footer { display: flex; align-items: center; justify-content: space-between; font-family: Inter, sans-serif; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+.work-mark { color: #f2eee7; font-size: 15px; font-weight: 700; letter-spacing: .08em; }
+.work-page-label, .work-kicker, .work-year, .work-status { color: #a39f98; font-family: Inter, sans-serif; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; }
+
+.work-intro { max-width: 1080px; margin: 0 auto; padding: 13vh 0 10vh; }
+.work-kicker { margin-bottom: 22px; color: var(--theme-color); }
+.work-intro h1 { margin: 0; font-size: clamp(58px, 11vw, 150px); font-weight: 400; letter-spacing: -.07em; line-height: .8; }
+.work-intro h1 i { color: var(--theme-color); font-weight: 400; }
+.work-hint { margin: 26px 0 0; color: #a39f98; font-family: Inter, sans-serif; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+
+.work-list { max-width: 1080px; margin: 0 auto 16vh; border-top: 1px solid #30302d; }
+.work-project { position: relative; border-bottom: 1px solid #30302d; transition: background-color .3s ease; }
+.work-project:hover, .work-project:focus-within { background: rgba(255,255,255,.025); }
+.work-project-head { display: grid; grid-template-columns: 74px 1fr auto auto; align-items: baseline; gap: 22px; padding: 28px 0; }
+.work-project h2 { margin: 0; font-size: clamp(30px, 5vw, 58px); font-weight: 400; letter-spacing: -.045em; line-height: .9; transition: color .25s ease; }
+.work-project:hover h2, .work-project:focus-within h2 { color: var(--theme-color); }
+.work-status { white-space: nowrap; }
+.github-link { padding: 9px 12px; border: 1px solid #45433f; color: #f2eee7; font-family: Inter, sans-serif; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; transition: background .2s, color .2s; }
+.github-link:hover, .github-link:focus-visible { background: var(--theme-color); color: #000; }
+.work-project-details { display: grid; grid-template-columns: minmax(0, 520px) 1fr; gap: 26px; max-height: 0; overflow: hidden; opacity: 0; transition: max-height .45s ease, opacity .25s ease, padding .35s ease; }
+.work-project:hover .work-project-details, .work-project:focus-within .work-project-details { max-height: 180px; padding: 0 0 28px 96px; opacity: 1; }
+.work-project-details p { margin: 0; color: #b5b0a8; font-size: 16px; line-height: 1.5; }
+.work-tags { display: flex; flex-wrap: wrap; align-content: start; gap: 8px; }
+.work-tags span { border: 1px solid #45433f; padding: 7px 9px; color: #b5b0a8; font-family: Inter, sans-serif; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }
+.work-mobile-preview { display: none; }
+
+.work-preview-follower { position: fixed; z-index: 10; width: min(350px, 29vw); padding: 8px; background: #e9e4dc; box-shadow: 0 18px 45px rgba(0,0,0,.48); opacity: 0; pointer-events: none; transform: translate(24px, -115%); transition: opacity .18s ease; }
+.work-preview-follower.is-visible { opacity: 1; }
+.work-preview-follower img { display: block; width: 100%; max-height: 220px; object-fit: cover; object-position: top; }
+
+.resume-preview-art { min-height: 180px; padding: 18px; background: #f6f4ef; color: #20201e; font-family: Inter, sans-serif; }
+.resume-preview-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; color: #5f5b55; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; }
+.resume-preview-top b { display: grid; width: 38px; height: 38px; place-items: center; border-radius: 50%; background: #b9d94c; color: #151515; font-size: 13px; }
+.resume-preview-line { width: 70%; height: 7px; margin: 10px 0; background: #c9c5bd; }.resume-preview-line.long { width: 94%; height: 13px; background: #282824; }.resume-preview-line.short { width: 45%; }
+.resume-preview-score { display: flex; justify-content: space-between; margin-top: 23px; padding-top: 13px; border-top: 1px solid #d4d0c9; color: #79736b; font-size: 10px; }.resume-preview-score strong { color: #4d641a; }
+.resume-preview-bars { display: flex; align-items: end; gap: 5px; height: 24px; margin-top: 12px; }.resume-preview-bars i { width: 14px; background: #b9d94c; }.resume-preview-bars i:nth-child(1) { height: 38%; }.resume-preview-bars i:nth-child(2) { height: 62%; }.resume-preview-bars i:nth-child(3) { height: 78%; }.resume-preview-bars i:nth-child(4) { height: 100%; }
+
+.work-footer { padding-top: 24px; border-top: 1px solid #30302d; color: #77736d; }.work-footer a { color: #f2eee7; }
+
+@media (max-width: 700px) {
+  .work-page { padding: 22px 22px 28px; }.work-intro { padding: 11vh 0 8vh; }.work-hint { display: none; }
+  .work-project-head { grid-template-columns: 46px 1fr; gap: 12px; padding: 22px 0 16px; }.work-status { grid-column: 2; }.github-link { grid-column: 2; justify-self: start; margin-top: 2px; }
+  .work-project-details, .work-project:hover .work-project-details, .work-project:focus-within .work-project-details { display: block; max-height: none; padding: 0 0 28px 58px; opacity: 1; overflow: visible; }.work-tags { margin-top: 18px; }.work-mobile-preview { display: block; margin-top: 22px; }.work-mobile-preview img { display: block; width: 100%; max-height: 225px; object-fit: cover; object-position: top; }.work-preview-follower { display: none; }.work-footer { font-size: 9px; }
+}

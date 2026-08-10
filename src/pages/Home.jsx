@@ -69,7 +69,7 @@ function Home({ activeColor, onColorSelect }) {
           </div>
           <div className="drawer-links">
             <a href="#/about"><span>01</span> about</a>
-            <a href="#/playground"><span>02</span> 404 ERROR</a>
+           <a href="#/playground"><span>02</span> 404 ERROR</a>
             <a href="https://in.pinterest.com/ric0207050/_created/" target="_blank" rel="noreferrer"><span>03</span> pinterest</a>
             <a href="https://www.instagram.com/_picture_perfect_02_/" target="_blank" rel="noreferrer"><span>04</span> instagram</a>
             <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/" target="_blank" rel="noreferrer"><span>05</span> linkedin</a>
@@ -92,6 +92,8 @@ function Home({ activeColor, onColorSelect }) {
                 window.location.hash = '#/about';
               } else if (id === 'icon-moto-sports') {
                 window.location.hash = '#/contact';
+              } else if (id === 'the-brigade') {
+                window.location.hash = '#/work';
               } else if (id === 'push') {
                 window.location.hash = '#';
               } else if (id === 'onyx-maps') {
@@ -147,8 +149,8 @@ function Home({ activeColor, onColorSelect }) {
               <a href="#/about">
                 <span>01</span> About
               </a>
-              <a href="#/playground">
-                <span>02</span> 404 Error
+              <a href="#/work">
+                <span>02</span> Work
               </a>
             </div>
           </div>
