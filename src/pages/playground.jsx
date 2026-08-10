@@ -59,7 +59,7 @@ function Playground() {
         <a className="playground-mark" href="#/" aria-label="Return home">
           RIYA CHHEDA
         </a>
-        <p className="playground-page-label">PLAYGROUND / 03</p>
+        <p className="playground-page-label">404 ERROR PAGE / 02</p>
       </header>
 
       <section className="not-found-hero" aria-label="Playground intro">

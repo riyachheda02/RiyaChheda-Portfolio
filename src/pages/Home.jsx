@@ -16,7 +16,7 @@ const projects = [
   },
   { 
     id: 'push', 
-    lines: ['404 ERROR'], 
+    lines: ['EXPERIENCE'], 
     comment: ['Click',' Me  ']
   },
   { 
@@ -69,7 +69,7 @@ function Home({ activeColor, onColorSelect }) {
           </div>
           <div className="drawer-links">
             <a href="#/about"><span>01</span> about</a>
-            <a href="#"><span>02</span> journal</a>
+            <a href="#/playground"><span>02</span> 404 ERROR</a>
             <a href="https://in.pinterest.com/ric0207050/_created/" target="_blank" rel="noreferrer"><span>03</span> pinterest</a>
             <a href="https://www.instagram.com/_picture_perfect_02_/" target="_blank" rel="noreferrer"><span>04</span> instagram</a>
             <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/" target="_blank" rel="noreferrer"><span>05</span> linkedin</a>
@@ -93,7 +93,7 @@ function Home({ activeColor, onColorSelect }) {
               } else if (id === 'icon-moto-sports') {
                 window.location.hash = '#/contact';
               } else if (id === 'push') {
-                window.location.hash = '#/playground';
+                window.location.hash = '#';
               } else if (id === 'onyx-maps') {
                 window.open(resumePdf, '_blank');
               } else {
@@ -145,10 +145,10 @@ function Home({ activeColor, onColorSelect }) {
             </div>
             <div className="info-column links">
               <a href="#/about">
-                <span>01</span> about
+                <span>01</span> About
               </a>
-              <a href="#">
-                <span>02</span> journal
+              <a href="#/playground">
+                <span>02</span> 404 Error
               </a>
             </div>
           </div>
