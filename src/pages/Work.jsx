@@ -18,7 +18,7 @@ const projects = [
   },
   {
     year: '2026',
-    name: 'Medical Chatbot (RAG)',
+    name: 'Medical Chatbot',
     status: 'Built',
     description: 'A retrieval-augmented chatbot designed to surface relevant medical information from a knowledge base.',
     technologies: ['Python', 'RAG', 'LangChain', 'Vector Database'],

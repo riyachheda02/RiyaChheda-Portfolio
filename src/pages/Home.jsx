@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import './Home.css';
 import ThemeSwitcher from '../components/ThemeSwitcher.jsx';
-import resumePdf from '../assets/Riya_Chheda_FlowCV_Resume_2026-06-03.pdf';
+import resumePdf from '../assets/MyCV.pdf';
 
 const projects = [
   { 
@@ -69,10 +69,11 @@ function Home({ activeColor, onColorSelect }) {
           </div>
           <div className="drawer-links">
             <a href="#/about"><span>01</span> about</a>
-           <a href="#/playground"><span>02</span> 404 ERROR</a>
-            <a href="https://in.pinterest.com/ric0207050/_created/" target="_blank" rel="noreferrer"><span>03</span> pinterest</a>
-            <a href="https://www.instagram.com/_picture_perfect_02_/" target="_blank" rel="noreferrer"><span>04</span> instagram</a>
-            <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/" target="_blank" rel="noreferrer"><span>05</span> linkedin</a>
+            <a href="#/playground"><span>02</span> 404 ERROR</a>
+             <a href="#/playground"><span>03</span> Blog</a>
+            <a href="https://in.pinterest.com/ric0207050/_created/" target="_blank" rel="noreferrer"><span>04</span> pinterest</a>
+            <a href="https://www.instagram.com/_picture_perfect_02_/" target="_blank" rel="noreferrer"><span>05</span> instagram</a>
+            <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/" target="_blank" rel="noreferrer"><span>06</span> linkedin</a>
           </div>
           <div className="drawer-credit">
             <p>design</p>
