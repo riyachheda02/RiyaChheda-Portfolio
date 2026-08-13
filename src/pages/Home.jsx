@@ -4,30 +4,30 @@ import ThemeSwitcher from '../components/ThemeSwitcher.jsx';
 import resumePdf from '../assets/MyCV.pdf';
 
 const projects = [
-  { 
-    id: 'studio-mega', 
-    lines: ['ABOUT','ME'], 
+  {
+    id: 'studio-mega',
+    lines: ['ABOUT', 'ME'],
     comment: ['Spoiler  ']
   },
-  { 
-    id: 'the-brigade', 
-    lines: ['FEATURE','WORK'] ,
-    comment: ['No',' Bugs*  ']
+  {
+    id: 'the-brigade',
+    lines: ['FEATURE', 'WORK'],
+    comment: ['No', ' Bugs*  ']
   },
-  { 
-    id: 'push', 
-    lines: ['EXPERIENCE'], 
-    comment: ['Click',' Me  ']
+  {
+    id: 'push',
+    lines: ['EXPERIENCE'],
+    comment: ['Click', ' Me  ']
   },
-  { 
-    id: 'onyx-maps', 
-    lines: ['VIEW', 'RESUME'], 
-    comment: ['Hire ','Me?  ']
+  {
+    id: 'onyx-maps',
+    lines: ['VIEW', 'RESUME'],
+    comment: ['Hire ', 'Me?  ']
   },
-  { 
-    id: 'icon-moto-sports', 
-    lines: ['CONTACT'], 
-    comment: ['Still',' Here  '] 
+  {
+    id: 'icon-moto-sports',
+    lines: ['CONTACT'],
+    comment: ['Still', ' Here  ']
   },
 ];
 
@@ -42,7 +42,7 @@ function Home({ activeColor, onColorSelect }) {
           <h1>
             RIYA<br />
             CHHEDA<br />
-           
+
           </h1>
         </div>
         <button
@@ -64,13 +64,13 @@ function Home({ activeColor, onColorSelect }) {
             <p className="drawer-label">Software Developer</p>
             <p> Mumbai, India </p>
             <a href="mailto:whyriyachheda@gmail.com" className="bold-link">
-             whyriyachheda@gmail.com
+              whyriyachheda@gmail.com
             </a>
           </div>
           <div className="drawer-links">
             <a href="#/about"><span>01</span> about</a>
             <a href="#/playground"><span>02</span> 404 ERROR</a>
-             <a href="#/playground"><span>03</span> Blog</a>
+            <a href="#/playground"><span>03</span> Blog</a>
             <a href="https://in.pinterest.com/ric0207050/_created/" target="_blank" rel="noreferrer"><span>04</span> pinterest</a>
             <a href="https://www.instagram.com/_picture_perfect_02_/" target="_blank" rel="noreferrer"><span>05</span> instagram</a>
             <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/" target="_blank" rel="noreferrer"><span>06</span> linkedin</a>
@@ -85,8 +85,8 @@ function Home({ activeColor, onColorSelect }) {
       {/* ══ SCROLLABLE: Project names ══ */}
       <main className="projects-container">
         {projects.map(({ id, lines, comment }) => (
-          <div 
-            className="project-item" 
+          <div
+            className="project-item"
             key={id}
             onClick={() => {
               if (id === 'studio-mega') {
@@ -131,7 +131,7 @@ function Home({ activeColor, onColorSelect }) {
           <h1 className="logo">
             RIYA<br />
             CHHEDA<br />
-            
+
           </h1>
         </div>
 
@@ -154,7 +154,7 @@ function Home({ activeColor, onColorSelect }) {
                 <span>02</span> 404 Error
               </a>
               <a href="#/work">
-                
+
               </a>
             </div>
           </div>
@@ -171,9 +171,10 @@ function Home({ activeColor, onColorSelect }) {
                 <span>05</span> linkedin
               </a>
             </div>
-            <div className="design-credit">
-              <p>design</p>
-              <p className="bold-text">feint</p>
+            <div className="social-col">
+            <a href="https://github.com/riyachheda02" target="_blank" rel="noreferrer">
+                <span>06</span> Github
+              </a>
             </div>
           </div>
         </footer>
