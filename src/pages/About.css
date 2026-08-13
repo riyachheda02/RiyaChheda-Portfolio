@@ -62,7 +62,7 @@
 }
 
 .about-intro h1 span {
-  color: #b9d94c;
+  color: var(--theme-color);
 }
 
 .about-side-note {
@@ -142,7 +142,7 @@
   margin: 30px auto 0;
   padding: 0 0 4px;
   border: 0;
-  border-bottom: 1px solid #b9d94c;
+  border-bottom: 1px solid var(--theme-color);
   background: transparent;
   color: #f2eee7;
   cursor: pointer;
@@ -205,7 +205,7 @@
 
 .journey-label {
   margin: 0 0 18px;
-  color: #b9d94c;
+  color: var(--theme-color);
   font-family: 'Inter', sans-serif;
   font-size: 11px;
   letter-spacing: 0.16em;
@@ -226,7 +226,7 @@
   max-width: 700px;
   margin: 0 auto;
   padding-left: 48px;
-  border-left: 1px solid #b9d94c;
+  border-left: 1px solid var(--theme-color);
   text-align: center;
 }
 
@@ -248,14 +248,14 @@
   left: -54px;
   width: 11px;
   height: 11px;
-  border: 1px solid #b9d94c;
+  border: 1px solid var(--theme-color);
   border-radius: 50%;
   background: #000000;
   content: '';
 }
 
 .journey-year {
-  color: #b9d94c;
+  color: var(--theme-color);
   font-family: 'Inter', sans-serif;
   font-size: 11px;
   letter-spacing: 0.1em;

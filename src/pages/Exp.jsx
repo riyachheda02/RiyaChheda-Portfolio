@@ -1,6 +1,118 @@
-//Internship: DBA Consultant
-//hackethon: sih 24, sih 25
-// collage -> thakur polytechnic: technofest 2nd runnerup(project exhibition)
-//3yrs (coding) , 2 Hackethon participated, 1 paper published (IJRPR), 4+ project built
-//Diploma in Computer Engineering (2021-2024) from Thakur Polytechnic, Mumbai
-//Degree in Computer Engineering (2024-2027) from Dwarkadas J. Sanghvi College of Engineering, Mumbai
+import './Exp.css';
+import dbaLogo from '../assets/logos/dba_internship.png';
+import sih2024Logo from '../assets/logos/sih2024.png';
+import sih2025Logo from '../assets/logos/sih25.png';
+import technoLogo from '../assets/logos/tpoly_techno.png';
+import degreeLogo from '../assets/logos/degree_clg.png';
+
+const stats = [
+  ['3+', 'Years coding'],
+  ['2', 'Hackathons participated'],
+  ['1', 'Paper published'],
+  ['4+', 'Projects built'],
+];
+
+const achievements = [
+  {
+    logo: sih2024Logo,
+    date: '2024',
+    title: 'Smart India Hackathon 2024',
+    description: 'Participated in Smart India Hackathon, collaborating to turn a problem statement into a working technology solution.',
+  },
+  {
+    logo: sih2025Logo,
+    date: '2025',
+    title: 'Smart India Hackathon 2025',
+    description: 'Returned to Smart India Hackathon to build, learn, and solve real-world challenges with a team.',
+  },
+  {
+    logo: technoLogo,
+    date: '2024',
+    title: 'Technofest — 2nd Runner-up',
+    description: 'Earned 2nd runner-up in the project exhibition at Thakur Polytechnic’s Technofest.',
+  },
+];
+
+function Exp() {
+  return (
+    <main className="exp-page">
+      <header className="exp-header">
+        <a className="exp-mark" href="#/" aria-label="Return home">RIYA CHHEDA</a>
+        <p className="exp-page-label">EXPERIENCE / 03</p>
+      </header>
+
+      <section className="exp-intro" aria-labelledby="experience-title">
+        <p className="exp-kicker">The journey so far</p>
+        <h1 id="experience-title">Learning by<br /><i>building.</i></h1>
+        <p className="exp-lead">A few milestones from my time in code, college, and collaborative problem-solving.</p>
+      </section>
+
+      <section className="exp-section" aria-labelledby="work-heading">
+        <p className="exp-section-label">01 / Work experience</p>
+        <h2 id="work-heading">Work experience</h2>
+        <article className="exp-row exp-work-row">
+          <img className="exp-logo" src={dbaLogo} alt="DBA Consultant internship logo" />
+          <div className="exp-row-copy">
+            <h3>DBA Consultant</h3>
+            <p className="exp-role">Internship</p>
+            <p>Gained practical exposure to database administration and the foundations of managing reliable data systems.</p>
+          </div>
+        </article>
+      </section>
+
+      <section className="exp-section" aria-labelledby="achievements-heading">
+        <p className="exp-section-label">02 / Achievements</p>
+        <h2 id="achievements-heading">Built beyond<br /><i>the classroom.</i></h2>
+        <div className="exp-timeline">
+          {achievements.map((item) => (
+            <article className="exp-row" key={item.title}>
+              <img className="exp-logo" src={item.logo} alt="" />
+              <div className="exp-row-copy">
+                <p className="exp-date">{item.date}</p>
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="exp-section exp-education" aria-labelledby="education-heading">
+        <p className="exp-section-label">03 / Education</p>
+        <h2 id="education-heading">Education</h2>
+        <article className="exp-row">
+          <img className="exp-logo" src={degreeLogo} alt="Dwarkadas J. Sanghvi College of Engineering logo" />
+          <div className="exp-row-copy">
+            <p className="exp-date">2024 — 2027</p>
+            <h3>Dwarkadas J. Sanghvi College of Engineering</h3>
+            <p>Degree in Computer Engineering · Mumbai</p>
+          </div>
+        </article>
+        <article className="exp-row exp-row-no-logo">
+          <img className="exp-logo" src={technoLogo} alt="Thakur Polytechnic Technofest logo" />
+          <div className="exp-row-copy">
+            <p className="exp-date">2021 — 2024</p>
+            <h3>Thakur Polytechnic</h3>
+            <p>Diploma in Computer Engineering · Mumbai</p>
+          </div>
+        </article>
+      </section>
+
+      <section className="exp-stats" aria-label="Career highlights">
+        {stats.map(([value, label]) => (
+          <div className="exp-stat" key={label}>
+            <strong>{value}</strong>
+            <span>{label}</span>
+          </div>
+        ))}
+      </section>
+
+      <footer className="exp-footer">
+        <a href="#/">Back to Home</a>
+        <span>Riya Chheda / Experience</span>
+      </footer>
+    </main>
+  );
+}
+
+export default Exp;
