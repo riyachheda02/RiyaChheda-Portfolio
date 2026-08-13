@@ -164,7 +164,7 @@
 
 .drawings-label {
   margin: 0 0 40px;
-  color: #b9d94c;
+  color: var(--theme-color);
   font-family: 'Inter', sans-serif;
   font-size: 11px;
   letter-spacing: 0.16em;

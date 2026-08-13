@@ -116,6 +116,8 @@ function Work() {
         {project?.image ? <img src={project.image} alt="" /> : <ResumePreview />}
       </div>
 
+      <p className="work-closing-note">Still figuring things out, still building things, still adding to the list.</p>
+
       <footer className="work-footer">
         <a href="#/">Back to Home</a>
         <span>Riya Chheda / Work</span>

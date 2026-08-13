@@ -36,6 +36,7 @@
 .exp-stat span { color: #a39f98; font-family: Inter, sans-serif; font-size: 10px; letter-spacing: .12em; line-height: 1.35; text-transform: uppercase; }
 .exp-footer { padding-top: 24px; border-top: 1px solid #30302d; color: #77736d; }
 .exp-footer a { color: #f2eee7; }
+.exp-closing-note { max-width: 430px; margin: 0 auto 12vh; color: #a39f98; font-size: 16px; font-style: italic; line-height: 1.5; text-align: center; }
 
 @media (max-width: 700px) {
   .exp-page { padding: 22px 22px 28px; }
@@ -51,4 +52,5 @@
   .exp-stat:nth-child(2) { border-right: 0; }
   .exp-stat:nth-child(-n + 2) { border-bottom: 1px solid #30302d; }
   .exp-footer { font-size: 9px; }
+  .exp-closing-note { margin-bottom: 9vh; font-size: 15px; }
 }

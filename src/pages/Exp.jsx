@@ -44,7 +44,7 @@ function Exp() {
       <section className="exp-intro" aria-labelledby="experience-title">
         <p className="exp-kicker">The journey so far</p>
         <h1 id="experience-title">Learning by<br /><i>building.</i></h1>
-        <p className="exp-lead">A few milestones from my time in code, college, and collaborative problem-solving.</p>
+        {/* <p className="exp-lead">A few milestones from my time in code, college, and collaborative problem-solving.</p> */}
       </section>
 
       <section className="exp-section" aria-labelledby="work-heading">
@@ -106,6 +106,8 @@ function Exp() {
           </div>
         ))}
       </section>
+
+      <p className="exp-closing-note">Not every experience was perfect, but each one left me better than I started.</p>
 
       <footer className="exp-footer">
         <a href="#/">Back to Home</a>
