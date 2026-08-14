@@ -17,19 +17,19 @@ const achievements = [
     logo: sih2024Logo,
     date: '2024',
     title: 'Smart India Hackathon 2024',
-    description: 'Participated in Smart India Hackathon, collaborating to turn a problem statement into a working technology solution.',
+    // description: 'Participated in Smart India Hackathon, collaborating to turn a problem statement into a working technology solution.',
   },
   {
     logo: sih2025Logo,
     date: '2025',
-    title: 'Smart India Hackathon 2025',
-    description: 'Returned to Smart India Hackathon to build, learn, and solve real-world challenges with a team.',
+     title: 'Smart India Hackathon 2025',
+    // description: 'Returned to Smart India Hackathon to build, learn, and solve real-world challenges with a team.',
   },
   {
     logo: technoLogo,
     date: '2024',
     title: 'Technofest — 2nd Runner-up',
-    description: 'Earned 2nd runner-up in the project exhibition at Thakur Polytechnic’s Technofest.',
+    // description: 'Earned 2nd runner-up in the project exhibition at Thakur Polytechnic’s Technofest.',
   },
 ];
 
@@ -55,7 +55,7 @@ function Exp() {
           <div className="exp-row-copy">
             <h3>DBA Consultant</h3>
             <p className="exp-role">Internship</p>
-            <p>Gained practical exposure to database administration and the foundations of managing reliable data systems.</p>
+            <p>During my internship at DBA Consultants, I worked with the MERN stack and gained practical experience in frontend and full-stack development, MongoDB, and GitHub. I also explored AI/ML fundamentals, including basic model training, and learned how these technologies come together in real-world projects.</p>
           </div>
         </article>
       </section>
@@ -83,7 +83,7 @@ function Exp() {
         <article className="exp-row">
           <img className="exp-logo" src={degreeLogo} alt="Dwarkadas J. Sanghvi College of Engineering logo" />
           <div className="exp-row-copy">
-            <p className="exp-date">2024 — 2027</p>
+            <p className="exp-date">2026 — 2029</p>
             <h3>Dwarkadas J. Sanghvi College of Engineering</h3>
             <p>Degree in Computer Engineering · Mumbai</p>
           </div>
@@ -91,7 +91,7 @@ function Exp() {
         <article className="exp-row exp-row-no-logo">
           <img className="exp-logo" src={technoLogo} alt="Thakur Polytechnic Technofest logo" />
           <div className="exp-row-copy">
-            <p className="exp-date">2021 — 2024</p>
+            <p className="exp-date">2023 — 2026</p>
             <h3>Thakur Polytechnic</h3>
             <p>Diploma in Computer Engineering · Mumbai</p>
           </div>

@@ -70,13 +70,15 @@ function Home({ activeColor, onColorSelect }) {
           <div className="drawer-links">
             <a href="#/about"><span>01</span> about</a>
             <a href="#/playground"><span>02</span> 404 error</a>
-
-            <a href="https://in.pinterest.com/ric0207050/_created/" target="_blank" rel="noreferrer"><span>03</span> pinterest</a>
-            <a href="https://www.instagram.com/_picture_perfect_02_/" target="_blank" rel="noreferrer"><span>04</span> instagram</a>
-            <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/" target="_blank" rel="noreferrer"><span>05</span> linkedin</a>
+            <a href="#/ai"><span>03</span> more cool stuff</a>
           </div>
           <div className="drawer-links">
-            <a href="https://github.com/riyachheda02" target="_blank" rel="noreferrer"><span>06</span> github</a>
+            <a href="https://in.pinterest.com/ric0207050/_created/" target="_blank" rel="noreferrer"><span>04</span> pinterest</a>
+            <a href="https://www.instagram.com/riyachheda02/" target="_blank" rel="noreferrer"><span>05</span> instagram</a>
+            <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/" target="_blank" rel="noreferrer"><span>06</span> linkedin</a>
+          </div>
+          <div className="drawer-links">
+            <a href="https://github.com/riyachheda02" target="_blank" rel="noreferrer"><span>07</span> github</a>
           </div>
         </div>
       </div>
@@ -152,7 +154,7 @@ function Home({ activeColor, onColorSelect }) {
               <a href="#/playground">
                 <span>02</span> 404 Error
               </a>
-             <a href="#/ai">
+              <a href="#/ai">
                 <span>03</span> More Cool Stuff
               </a>
             </div>
@@ -161,20 +163,19 @@ function Home({ activeColor, onColorSelect }) {
           <div className="footer-right">
             <div className="social-col">
               <a href="https://in.pinterest.com/ric0207050/_created/" target="_blank" rel="noreferrer">
-                <span>03</span> pinterest
+                <span>04</span> pinterest
               </a>
-              <a href="https://www.instagram.com/_picture_perfect_02_/" target="_blank" rel="noreferrer">
-                <span>04</span> instagram
+              <a href="https://www.instagram.com/riyachheda02/" target="_blank" rel="noreferrer">
+                <span>05</span> instagram
               </a>
               <a href="https://www.linkedin.com/in/riya-chheda-7b8263351/" target="_blank" rel="noreferrer">
-                <span>05</span> linkedin
+                <span>06</span> linkedin
               </a>
             </div>
             <div className="social-col">
               <a href="https://github.com/riyachheda02" target="_blank" rel="noreferrer">
-                <span>06</span> Github
+                <span>07</span> Github
               </a>
-
             </div>
           </div>
         </footer>

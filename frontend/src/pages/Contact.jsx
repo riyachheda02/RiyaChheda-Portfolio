@@ -31,7 +31,7 @@ const connectCards = [
     name: 'Instagram',
     tag: 'Visuals',
     label: 'Open Instagram',
-    href: 'https://www.instagram.com/_picture_perfect_02_/',
+    href: 'https://www.instagram.com/riyachheda02/',
     image: instacard,
     bgColor: '#e4405f',
     message: 'Hurray! You found my Instagram',

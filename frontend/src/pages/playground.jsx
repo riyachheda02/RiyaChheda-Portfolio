@@ -16,10 +16,10 @@ import drawing11 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.49.30 PM
 import drawing12 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.49.55 PM.jpeg';
 import drawing13 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.52.40 PM.jpeg';
 import drawing14 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.53.34 PM.jpeg';
-
+import drawing15 from '../assets/drwaing/WhatsApp Image 2026-08-14 at 11.12.54 AM.jpeg';
 const drawings = [
   drawing1, drawing2, drawing3, drawing4, drawing5, drawing6, drawing7,
-  drawing8, drawing9, drawing10, drawing11, drawing12, drawing13, drawing14,
+  drawing8, drawing9, drawing10, drawing11, drawing12, drawing13, drawing14, drawing15
 ];
 
 function Playground() {
