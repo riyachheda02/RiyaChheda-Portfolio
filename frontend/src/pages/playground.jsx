@@ -1,26 +1,16 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import './Playground.css';
 import favVideo from '../assets/FAVV.mp4';
-// Import all drawings from the drwaing folder
-import drawing1 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.46.43 PM (1).jpeg';
-import drawing2 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.46.43 PM.jpeg';
-import drawing3 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.46.44 PM (1).jpeg';
-import drawing4 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.46.44 PM.jpeg';
-import drawing5 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.46.45 PM (1).jpeg';
-import drawing6 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.46.45 PM.jpeg';
-import drawing7 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.49.29 PM (1).jpeg';
-import drawing8 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.49.29 PM.jpeg';
-import drawing9 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.49.30 PM (1).jpeg';
-import drawing10 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.49.30 PM (2).jpeg';
-import drawing11 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.49.30 PM.jpeg';
-import drawing12 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.49.55 PM.jpeg';
-import drawing13 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.52.40 PM.jpeg';
-import drawing14 from '../assets/drwaing/WhatsApp Image 2026-07-26 at 8.53.34 PM.jpeg';
-import drawing15 from '../assets/drwaing/WhatsApp Image 2026-08-14 at 11.12.54 AM.jpeg';
-const drawings = [
-  drawing1, drawing2, drawing3, drawing4, drawing5, drawing6, drawing7,
-  drawing8, drawing9, drawing10, drawing11, drawing12, drawing13, drawing14, drawing15
-];
+
+// Every supported image placed in this folder is included in the gallery automatically.
+const drawingModules = import.meta.glob('../assets/drwaing/*.{jpeg,jpg,png,webp}', {
+  eager: true,
+  import: 'default',
+  query: '?url',
+});
+const drawings = Object.entries(drawingModules)
+  .sort(([firstPath], [secondPath]) => firstPath.localeCompare(secondPath))
+  .map(([, source]) => source);
 
 function Playground() {
   const [cursorPos, setCursorPos] = useState({ x: -200, y: -200 });

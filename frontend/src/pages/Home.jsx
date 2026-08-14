@@ -17,7 +17,7 @@ const projects = [
   {
     id: 'push',
     lines: ['EXPERIENCE'],
-    comment: ['Click', ' Me  ']
+    comment: ['Character', 'Development  ']
   },
   {
     id: 'onyx-maps',
