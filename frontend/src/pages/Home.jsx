@@ -70,7 +70,7 @@ function Home({ activeColor, onColorSelect }) {
           <div className="drawer-links">
             <a href="#/about"><span>01</span> about</a>
             <a href="#/playground"><span>02</span> 404 error</a>
-            <a href="#/ai"><span>03</span> more cool stuff</a>
+            <a href="#/ai"><span>03</span> more cool stuff✨</a>
           </div>
           <div className="drawer-links">
             <a href="https://in.pinterest.com/ric0207050/_created/" target="_blank" rel="noreferrer"><span>04</span> pinterest</a>
