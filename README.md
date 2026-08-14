@@ -1,54 +1,62 @@
-# Project Name
+# Riya Chheda — Personal Portfolio
 
-Short description of the project.
+A modern personal portfolio website showcasing my projects, skills, experience, education, achievements, and publications.
+
+## 🌐 Live Website
+
+[Visit My Portfolio](https://riyachheda.vercel.app)
 
 ## ✨ Features
 
-- Feature 1
-- Feature 2
-- Feature 3
+- Personal introduction and profile
+- About me section
+- Featured projects with descriptions and technologies
+- Experience and internship details
+- Education and achievements
+- Certifications and publications
+- Resume section
+- Social media and GitHub links
+- AI-powered portfolio assistant
+- Responsive and modern UI
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-- React
+- React.js
 - Vite
+- JavaScript
 - Tailwind CSS
 
 ### Backend
 - Node.js
-- Express
-- Gemini API
-- Firebase
+- Express.js
 
-## 📁 Project Structure
+### AI
+- Google Gemini API
+- AI-powered portfolio assistant
 
-frontend/ → Client-side application  
-backend/ → Server-side API
+### Tools & Platforms
+- Git
+- GitHub
+- Vercel
+- Render
+- Figma
 
-## ⚙️ Setup
+## 📂 Project Structure
 
-### Frontend
-
-cd frontend
-npm install
-npm run dev
-
-### Backend
-
-cd backend
-npm install
-npm run dev
-
-## 🔐 Environment Variables
-
-Explain what variables are required **without putting the actual API keys here**.
-
-## 🚀 Deployment
-
-Frontend → Vercel/Netlify  
-Backend → Render/Railway/etc.
-
-## 👨‍💻 Author
-
-Your name
+```text
+Portfolio/
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── ...
+│
+├── backend/
+│   ├── src/
+│   ├── package.json
+│   └── ...
+│
+├── .gitignore
+└── README.md
