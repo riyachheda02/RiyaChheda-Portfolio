@@ -3,7 +3,7 @@ import './App.css';
 import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
 import Contact from './pages/Contact.jsx';
-import Playground from './pages/Playground.jsx';
+import Playground from './pages/playground.jsx';
 import Work from './pages/Work.jsx';
 import Exp from './pages/Exp.jsx';
 import AiPage from './pages/cool_stuff_ai.jsx';
