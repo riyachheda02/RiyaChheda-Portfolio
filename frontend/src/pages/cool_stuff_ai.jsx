@@ -95,7 +95,7 @@ function AiPage() {
         <a className="ai-mark" href="#/" aria-label="Return home">
           RIYA CHHEDA
         </a>
-        <p className="ai-page-label">COOL STUFF / AI</p>
+        <p className="ai-page-label">COOL STUFF / AI /03</p>
       </header>
 
       {/* ── Intro ── */}

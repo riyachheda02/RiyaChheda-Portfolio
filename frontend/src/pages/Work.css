@@ -26,6 +26,8 @@
 .work-status { white-space: nowrap; }
 .github-link { padding: 9px 12px; border: 1px solid #45433f; color: #f2eee7; font-family: Inter, sans-serif; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; transition: background .2s, color .2s; }
 .github-link:hover, .github-link:focus-visible { background: var(--theme-color); color: #000; }
+.github-link.is-disabled { cursor: default; opacity: .5; }
+.github-link.is-disabled:hover { background: transparent; color: #f2eee7; }
 .work-project-details { display: grid; grid-template-columns: minmax(0, 520px) 1fr; gap: 26px; max-height: 0; overflow: hidden; opacity: 0; transition: max-height .45s ease, opacity .25s ease, padding .35s ease; }
 .work-project:hover .work-project-details, .work-project:focus-within .work-project-details { max-height: 180px; padding: 0 0 28px 96px; opacity: 1; }
 .work-project-details p { margin: 0; color: #b5b0a8; font-size: 16px; line-height: 1.5; }

@@ -5,8 +5,6 @@ import medicalRagImage from '../assets/works/MedicalChatbotRAG.png';
 import focusForgeImage from '../assets/works/focusForge.png';
 import moodTrackerImage from '../assets/works/MoodTraker.png';
 
-const githubProfile = 'https://github.com/riyachheda02';
-
 const projects = [
   {
     year: '2026',
@@ -15,6 +13,7 @@ const projects = [
     description: 'A practical resume review tool that helps turn a first draft into a stronger application-ready document.',
     technologies: ['React', 'JavaScript', 'CSS', 'Vite'],
     previewClass: 'resume-preview',
+    repoUrl: '', // Paste the Resume Checker repository URL here.
   },
   {
     year: '2026',
@@ -23,6 +22,7 @@ const projects = [
     description: 'A retrieval-augmented chatbot designed to surface relevant medical information from a knowledge base.',
     technologies: ['Python', 'RAG', 'LangChain', 'Vector Database'],
     image: medicalRagImage,
+    repoUrl: 'https://github.com/riyachheda02/medical-rag-chatbot',
   },
   {
     year: '2026',
@@ -31,6 +31,7 @@ const projects = [
     description: 'This little corner of the internet — an experimental portfolio made to feel more like a place than a page.',
     technologies: ['React', 'Vite', 'CSS', 'GSAP'],
     image: portfolioImage,
+    repoUrl: '', // Paste the Portfolio Website repository URL here.
   },
   {
     year: '2026',
@@ -39,6 +40,7 @@ const projects = [
     description: 'My diploma major project: a focused productivity space for planning, tracking, and doing meaningful work.',
     technologies: ['React', 'Node.js', 'Express', 'MongoDB'],
     image: focusForgeImage,
+    repoUrl: '', // Paste the FocusForge repository URL here.
   },
   {
     year: '2026',
@@ -47,6 +49,7 @@ const projects = [
     description: 'A gentle daily mood-tracking mobile app for reflecting on feelings and noticing patterns over time.',
     technologies: ['React Native', 'Expo Go', 'JavaScript', 'AsyncStorage'],
     image: moodTrackerImage,
+    repoUrl: 'https://github.com/riyachheda02/Mood_Tracker_App', // Paste the Mood Tracker repository URL here.
   },
 ];
 
@@ -97,7 +100,11 @@ function Work() {
               <span className="work-year">{item.year}</span>
               <h2>{item.name}</h2>
               <span className="work-status">{item.status}</span>
-              <a href={githubProfile} target="_blank" rel="noreferrer" className="github-link">GitHub ↗</a>
+              {item.repoUrl ? (
+                <a href={item.repoUrl} target="_blank" rel="noreferrer" className="github-link">Code ↗</a>
+              ) : (
+                <span className="github-link is-disabled">Code link soon</span>
+              )}
             </div>
             <div className="work-project-details">
               <p>{item.description}</p>
