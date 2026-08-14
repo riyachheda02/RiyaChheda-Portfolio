@@ -15,9 +15,10 @@ const PORT = process.env.PORT || 5000;
 app.use(helmet());
 
 // CORS
+const allowedOrigin = process.env.FRONTEND_URL;
 app.use(
   cors({
-    origin: process.env.FRONTEND_URL,
+    origin: allowedOrigin ? [allowedOrigin, "https://portfo1.onrender.com"] : "*",
     methods: ["GET", "POST"],
     allowedHeaders: ["Content-Type"]
   })
@@ -45,5 +46,5 @@ app.use("/api/ai", aiRoutes);
 app.use(errorHandler);
 
 app.listen(PORT, () => {
-  console.log(`🚀 Server running on http://localhost:${PORT}`);
+  console.log(`🚀 Server running on https://portfo1.onrender.com`);
 });
