@@ -1,0 +1,100 @@
+{
+  "name": "Riya Chheda",
+
+  "about": "Computer Engineering diploma student with Software Engineering internship experience and hands-on experience in web and mobile application development using React, React Native, Node.js, Firebase, and Java. Interested in AI/ML, RAG, and full-stack development.",
+
+  "education": [
+    {
+      "degree": "Diploma in Computer Engineering",
+      "institution": "Thakur Polytechnic",
+      "year": "2023 - 2026",
+      "aggregate": "92.53%"
+    },
+    {
+      "degree": "SSC",
+      "institution": "Mahindra Academy",
+      "year": "2011 - 2023",
+      "percentage": "82%"
+    }
+  ],
+
+  "skills": {
+    "languages": ["C", "C++", "Java", "JavaScript", "Python"],
+    "frontend": [
+      "HTML",
+      "CSS",
+      "React.js",
+      "React Native",
+      "Tailwind CSS",
+      "ShadCN UI"
+    ],
+    "backend": [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Firebase"
+    ],
+    "ai_ml": [
+      "Machine Learning Basics",
+      "RAG",
+      "LangChain",
+      "Hugging Face Embeddings",
+      "FAISS"
+    ],
+    "database": [
+      "SQL",
+      "Firebase Firestore"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Figma",
+      "Expo",
+      "Canva"
+    ]
+  },
+
+  "projects": [
+    {
+      "name": "FocusForge",
+      "year": "2026",
+      "description": "AI-powered study and productivity platform with personalized roadmaps, AI quizzes, study scheduling, productivity tools, community collaboration, document management, and AI assistance.",
+      "technologies": ["React", "Firebase", "AI"]
+    },
+    {
+      "name": "MediBot",
+      "year": "2026",
+      "description": "RAG-based medical chatbot with context-aware responses, document retrieval, and persistent chat history.",
+      "technologies": [
+        "Python",
+        "LangChain",
+        "Hugging Face",
+        "FAISS",
+        "Streamlit"
+      ]
+    },
+    {
+      "name": "Resume Helper Bot",
+      "year": "2025",
+      "description": "AI-powered resume analyzer and builder with resume evaluation, content enhancement, and ATS-friendly optimization.",
+      "technologies": ["AI", "Web Development"]
+    }
+  ],
+
+  "experience": [
+    {
+      "role": "Software Engineering Intern",
+      "company": "DBA Consultants Pvt. Ltd.",
+      "duration": "06/2025 - 08/2025",
+      "description": "Developed web and mobile application features using React, React Native, Firebase, and JavaScript. Built APIs, authentication systems, and database functionality while using Git, GitHub, and Figma for collaboration and UI/UX design."
+    }
+  ],
+
+  "achievements": [
+    "2nd Runner-Up – Technofest 2026, Thakur Polytechnic",
+    "Published a research paper on FocusForge in IJRPR 2026",
+    "Participant – Smart India Hackathon 2025",
+    "Participant – State-Level Paper Presentation, Pravin Patil College 2025",
+    "Participant – Smart India Hackathon 2024"
+  ]
+}
