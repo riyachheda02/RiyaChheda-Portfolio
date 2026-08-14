@@ -155,7 +155,7 @@ function Home({ activeColor, onColorSelect }) {
                 <span>02</span> 404 Error
               </a>
               <a href="#/ai">
-                <span>03</span> More Cool Stuff
+                <span>03</span> More Cool Stuff✨
               </a>
             </div>
           </div>
