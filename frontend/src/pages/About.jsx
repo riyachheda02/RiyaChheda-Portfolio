@@ -3,6 +3,34 @@ import selfPhoto from '../assets/selfPhoto.png';
 import skillsImage from '../assets/skills.png';
 import { useState } from 'react';
 
+// Change any `level` value here later to update both the percentage and its progress bar.
+const skillGroups = [
+	{
+		title: 'Languages',
+		skills: [['C', 75], ['C++', 75], ['Java', 78], ['JavaScript', 88], ['Python', 75]],
+	},
+	{
+		title: 'Frontend & Mobile Development',
+		skills: [['HTML', 95], ['CSS', 90], ['React.js', 90], ['React Native', 80], ['Tailwind CSS', 85], ['ShadCN UI', 75]],
+	},
+	{
+		title: 'Tools & Platforms',
+		skills: [['Git', 88], ['GitHub', 88], ['Figma', 80], ['Expo', 78], ['Canva', 85]],
+	},
+	{
+		title: 'AI / ML',
+		skills: [['Machine Learning Basics', 70], ['RAG', 72], ['LangChain', 70], ['Hugging Face Embeddings', 68], ['FAISS', 68]],
+	},
+	{
+		title: 'Backend',
+		skills: [['Node.js', 82], ['Express.js', 80], ['REST APIs', 85], ['Firebase', 85], ['Authentication', 78]],
+	},
+	{
+		title: 'Database',
+		skills: [['SQL', 72], ['Firebase Firestore', 82]],
+	},
+];
+
 function About() {
 	const [showMore, setShowMore] = useState(false);
 
@@ -110,37 +138,37 @@ Until then, you'll probably find me building something, learning something new..
 			<section className="capabilities-section" aria-labelledby="capabilities-heading">
 				<div className="capabilities-heading">
 					<p>Capability</p>
-					<h2 id="capabilities-heading">Technical<br />skills</h2>
+					<h2 id="capabilities-heading">Technical<br /><i>skills.</i></h2>
 				</div>
 				<div className="capabilities-grid">
 					<article className="capability-card">
 						<p className="capability-label">01 / Frontend</p>
-						<h3>Interface<br />development</h3>
+						<h3>Frontend<br />development</h3>
 						<ul>
-							<li><span>React</span><em>Component-led UI</em></li>
-							<li><span>React Native</span><em>Mobile experiences</em></li>
-							<li><span>HTML / CSS</span><em>Responsive layouts</em></li>
-							<li><span>JavaScript</span><em>Interactive web</em></li>
+							<li style={{ '--skill-level': '90%' }}><span>React</span><b>90%</b><em>Component-led UI</em></li>
+							<li style={{ '--skill-level': '80%' }}><span>React Native</span><b>80%</b><em>Mobile experiences</em></li>
+							<li style={{ '--skill-level': '95%' }}><span>HTML / CSS</span><b>95%</b><em>Responsive layouts</em></li>
+							<li style={{ '--skill-level': '88%' }}><span>JavaScript</span><b>88%</b><em>Interactive web</em></li>
 						</ul>
 					</article>
 					<article className="capability-card">
 						<p className="capability-label">02 / Backend</p>
-						<h3>Product<br />engineering</h3>
+						<h3>Backend<br />development</h3>
 						<ul>
-							<li><span>Node.js</span><em>APIs &amp; services</em></li>
-							<li><span>Express</span><em>Application logic</em></li>
-							<li><span>MongoDB</span><em>Data modelling</em></li>
-							<li><span>Firebase</span><em>Rapid development</em></li>
+							<li style={{ '--skill-level': '82%' }}><span>Node.js</span><b>82%</b><em>APIs &amp; services</em></li>
+							<li style={{ '--skill-level': '80%' }}><span>Express</span><b>80%</b><em>Application logic</em></li>
+							<li style={{ '--skill-level': '78%' }}><span>MongoDB</span><b>78%</b><em>Data modelling</em></li>
+							<li style={{ '--skill-level': '85%' }}><span>Firebase</span><b>85%</b><em>Rapid development</em></li>
 						</ul>
 					</article>
 					<article className="capability-card">
 						<p className="capability-label">03 / Toolkit</p>
-						<h3>Always<br />learning</h3>
+						<h3>Tools &amp;<br />technologies</h3>
 						<ul>
-							<li><span>Python</span><em>Experiments &amp; AI</em></li>
-							<li><span>Java</span><em>Core programming</em></li>
-							<li><span>Git / GitHub</span><em>Version control</em></li>
-							<li><span>Figma</span><em>Design collaboration</em></li>
+							<li style={{ '--skill-level': '75%' }}><span>Python</span><b>75%</b><em>Experiments &amp; AI</em></li>
+							<li style={{ '--skill-level': '78%' }}><span>Java</span><b>78%</b><em>Core programming</em></li>
+							<li style={{ '--skill-level': '88%' }}><span>Git / GitHub</span><b>88%</b><em>Version control</em></li>
+							<li style={{ '--skill-level': '80%' }}><span>Figma</span><b>80%</b><em>Design collaboration</em></li>
 						</ul>
 					</article>
 				</div>
