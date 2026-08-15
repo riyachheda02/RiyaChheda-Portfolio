@@ -1,6 +1,5 @@
 import './About.css';
 import selfPhoto from '../assets/selfPhoto.png';
-import baggageImage from '../assets/baggage.jpeg';
 import skillsImage from '../assets/skills.png';
 import { useState } from 'react';
 
@@ -92,7 +91,7 @@ Until then, you'll probably find me building something, learning something new..
 				</div>
 			</section>
 
-<section className="about-quote" aria-label="Technical skills">
+{/* <section className="about-quote" aria-label="Technical skills">
 							<div className="quote-heading">
 								<h2>I carry some baggage of </h2>
 								<h2><i>
@@ -101,32 +100,102 @@ Until then, you'll probably find me building something, learning something new..
 							<figure className="quote-image-frame">
 								<img src={baggageImage} alt="A suitcase filled with technical skills" className="quote-image" />
 							</figure>
-						</section>
+						</section> */}
 
-						<section className="journey-section" aria-labelledby="journey-heading">
-							<p className="journey-label">The journey so far</p>
-							{/* <h2 id="journey-heading">Learning, growing, becoming.</h2> */}
-							<div className="journey-timeline">
-								<article className="journey-step">
-									<span className="journey-year">2011 - 2023</span>
-									<div>
-										<h3>Mahindra Academy</h3>
-										{/* <p>School years where curiosity, creativity, and a love for making things first took shape.</p> */}
-									</div>
-								</article>
-								<article className="journey-step">
-									<span className="journey-year">2023 - 2026</span>
-									<div>
-										<h3>Thakur Polytechnic</h3>
-										<p>Diploma in Computer Engineering</p>
-									</div>
-								</article>
-							</div>
-							<br></br>
-							<figure className="skills-image-frame">
-								<img src={skillsImage} alt="Creative skills and strengths brought to every project" className="skills-image" />
-							</figure>
-						</section>
+			
+
+
+			
+			
+			<section className="capabilities-section" aria-labelledby="capabilities-heading">
+				<div className="capabilities-heading">
+					<p>Capability</p>
+					<h2 id="capabilities-heading">Technical<br />skills</h2>
+				</div>
+				<div className="capabilities-grid">
+					<article className="capability-card">
+						<p className="capability-label">01 / Frontend</p>
+						<h3>Interface<br />development</h3>
+						<ul>
+							<li><span>React</span><em>Component-led UI</em></li>
+							<li><span>React Native</span><em>Mobile experiences</em></li>
+							<li><span>HTML / CSS</span><em>Responsive layouts</em></li>
+							<li><span>JavaScript</span><em>Interactive web</em></li>
+						</ul>
+					</article>
+					<article className="capability-card">
+						<p className="capability-label">02 / Backend</p>
+						<h3>Product<br />engineering</h3>
+						<ul>
+							<li><span>Node.js</span><em>APIs &amp; services</em></li>
+							<li><span>Express</span><em>Application logic</em></li>
+							<li><span>MongoDB</span><em>Data modelling</em></li>
+							<li><span>Firebase</span><em>Rapid development</em></li>
+						</ul>
+					</article>
+					<article className="capability-card">
+						<p className="capability-label">03 / Toolkit</p>
+						<h3>Always<br />learning</h3>
+						<ul>
+							<li><span>Python</span><em>Experiments &amp; AI</em></li>
+							<li><span>Java</span><em>Core programming</em></li>
+							<li><span>Git / GitHub</span><em>Version control</em></li>
+							<li><span>Figma</span><em>Design collaboration</em></li>
+						</ul>
+					</article>
+				</div>
+			</section>
+
+<figure className="skills-image-frame">
+				<img src={skillsImage} alt="Creative skills and strengths brought to every project" className="skills-image" />
+			</figure>
+
+
+
+<section className="inspiration-section" aria-labelledby="inspiration-heading">
+				<div className="inspiration-intro">
+					<p>Inspiration</p>
+					<h2 id="inspiration-heading">People whose work<br /><i>keeps me curious.</i></h2>
+				</div>
+				<div className="inspiration-groups">
+					<div className="inspiration-group">
+						<p className="inspiration-label">Storytellers</p>
+						<div className="inspiration-list">
+							<div><h3>Khaled Hosseini</h3><p>Stories that stay with you long after the last page.</p></div>
+							<div><h3>Hayao Miyazaki</h3><p>Turning imagination into worlds that feel strangely real.</p></div>
+							<div><h3>Hajime Isayama</h3><p>A reminder that stories can be beautiful, brutal, and deeply human.</p></div>
+						</div>
+					</div>
+					<div className="inspiration-group">
+						<p className="inspiration-label">Builders</p>
+						<div className="inspiration-list">
+							<div><h3>Sundar Pichai</h3><p>Quiet leadership, curiosity, and the belief that technology should reach everyone.</p></div>
+							<div><h3>Steve Jobs</h3><p><i>Stay hungry. Stay foolish.</i></p></div>
+						</div>
+					</div>
+					<div className="inspiration-group">
+						<p className="inspiration-label">Companies</p>
+						<div className="inspiration-list">
+							<div><h3>Amul</h3><p>Simple, familiar, and unmistakably Indian.</p></div>
+							<div><h3>Zomato</h3><p>Making an everyday experience feel effortless and fun.</p></div>
+							<div><h3>Paper Boat</h3><p>Turning nostalgia into a brand.</p></div>
+							<div><h3>Google</h3><p>Making curiosity searchable.</p></div>
+							<div><h3>LEGO</h3><p>Giving imagination something to build with.</p></div>
+						</div>
+					</div>
+					<div className="inspiration-group">
+						<p className="inspiration-label">Style &amp; visuals</p>
+						<div className="inspiration-list">
+							<div><h3>Marvel Rivals</h3><p>Turning characters into worlds.</p></div>
+							<div><h3>GAWX</h3><p>Proof that simple ideas can become something visually unforgettable.</p></div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+
+
+
 			<p className="about-goodbye"><i>Now byee...</i></p>
 
 			<footer className="about-footer">
