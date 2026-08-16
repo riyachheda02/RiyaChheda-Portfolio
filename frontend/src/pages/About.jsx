@@ -172,8 +172,6 @@ Until then, you'll probably find me building something, learning something new..
 					<div className="inspiration-group">
 						<p className="inspiration-label">Companies</p>
 						<div className="inspiration-list">
-							<div><h3>Amul</h3><p>Simple, familiar, and unmistakably Indian.</p></div>
-							<div><h3>Zomato</h3><p>Making an everyday experience feel effortless and fun.</p></div>
 							<div><h3>Paper Boat</h3><p>Turning nostalgia into a brand.</p></div>
 							<div><h3>Google</h3><p>Making curiosity searchable.</p></div>
 							<div><h3>LEGO</h3><p>Giving imagination something to build with.</p></div>
