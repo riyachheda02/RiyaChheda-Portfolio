@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import './Playground.css';
 import favVideo from '../assets/FAVV.mp4';
+import CdPlayer from '../components/CdPlayer.jsx';
 
 // Every supported image placed in this folder is included in the gallery automatically.
 const drawingModules = import.meta.glob('../assets/drwaing/*.{jpeg,jpg,png,webp}', {
@@ -90,6 +91,9 @@ function Playground() {
       </section>
 
       <p className="playground-goodbye"><i>yes, i did all of these...😌</i></p>
+
+      {/* CD Jukebox Music Player */}
+      <CdPlayer />
 
       <footer className="playground-footer">
         <a href="#/">Back to Home</a>
