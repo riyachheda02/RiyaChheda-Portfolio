@@ -9,7 +9,7 @@ const projects = [
   {
     year: '2026',
     name: 'Resume Checker',
-    status: 'Built',
+    status: 'Work in progress',
     description: 'A practical resume review tool that helps turn a first draft into a stronger application-ready document.',
     technologies: ['React', 'JavaScript', 'CSS', 'Vite'],
     previewClass: 'resume-preview',

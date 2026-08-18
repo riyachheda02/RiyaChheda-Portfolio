@@ -151,11 +151,11 @@ Until then, you'll probably find me building something, learning something new..
 <section className="inspiration-section" aria-labelledby="inspiration-heading">
 				<div className="inspiration-intro">
 					<p>Inspiration</p>
-					<h2 id="inspiration-heading">People whose work<br /><i>keeps me curious.</i></h2>
+					<h2 id="inspiration-heading">The things that shape<br /><i>my curiosity.</i></h2>
 				</div>
 				<div className="inspiration-groups">
 					<div className="inspiration-group">
-						<p className="inspiration-label">Storytellers</p>
+						<p className="inspiration-label">Stories</p>
 						<div className="inspiration-list">
 							<div><h3>Khaled Hosseini</h3><p>Stories that stay with you long after the last page.</p></div>
 							<div><h3>Hayao Miyazaki</h3><p>Turning imagination into worlds that feel strangely real.</p></div>
@@ -163,14 +163,14 @@ Until then, you'll probably find me building something, learning something new..
 						</div>
 					</div>
 					<div className="inspiration-group">
-						<p className="inspiration-label">Builders</p>
+						<p className="inspiration-label">People & ideas</p>
 						<div className="inspiration-list">
 							<div><h3>Sundar Pichai</h3><p>Quiet leadership, curiosity, and the belief that technology should reach everyone.</p></div>
 							<div><h3>Steve Jobs</h3><p><i>Stay hungry. Stay foolish.</i></p></div>
 						</div>
 					</div>
 					<div className="inspiration-group">
-						<p className="inspiration-label">Companies</p>
+						<p className="inspiration-label">Brands & Culture</p>
 						<div className="inspiration-list">
 							<div><h3>Paper Boat</h3><p>Turning nostalgia into a brand.</p></div>
 							<div><h3>Google</h3><p>Making curiosity searchable.</p></div>
@@ -178,7 +178,7 @@ Until then, you'll probably find me building something, learning something new..
 						</div>
 					</div>
 					<div className="inspiration-group">
-						<p className="inspiration-label">Style &amp; visuals</p>
+						<p className="inspiration-label">Visual Worlds</p>
 						<div className="inspiration-list">
 							<div><h3>Marvel Rivals</h3><p>Turning characters into worlds.</p></div>
 							<div><h3>GAWX</h3><p>Proof that simple ideas can become something visually unforgettable.</p></div>
