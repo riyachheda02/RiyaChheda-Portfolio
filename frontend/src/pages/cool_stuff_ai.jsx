@@ -105,7 +105,7 @@ function AiPage() {
           <p className="ai-eyebrow">Ask anything</p>
           <h1>Chat with my AI</h1>
           <p className="ai-subtitle">
-            Powered by Gemini · Knows everything about me · Might also be a little sarcastic
+            Powered by Gemini · Knows everything about me ·
           </p>
         </div>
       </section>
