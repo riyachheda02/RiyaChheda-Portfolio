@@ -97,7 +97,7 @@ function Playground() {
 
       <footer className="playground-footer">
         <a href="#/">Back to Home</a>
-        <span>Riya Chheda / Playground</span>
+        <span>Riya Chheda / 404 ERROR PAGE</span>
       </footer>
     </main>
   );
