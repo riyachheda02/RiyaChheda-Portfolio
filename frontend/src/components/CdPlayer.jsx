@@ -21,6 +21,10 @@ import breathAudio from '../assets/songs/Every Breath You Take/WhatsApp Audio 20
 import olderCover from '../assets/songs/older/WhatsApp Image 2026-08-16 at 12.55.09 AM.jpeg';
 import olderAudio from '../assets/songs/older/WhatsApp Audio 2026-08-16 at 1.34.20 PM.mpeg?url';
 
+// Song 6: Co2
+import co2Cover from '../assets/songs/Co2/WhatsApp Image 2026-08-16 at 12.55.08 AM (2).jpeg';
+import co2Audio from '../assets/songs/Co2/WhatsApp Audio 2026-08-26 at 6.31.43 PM.mpeg?url';
+
 const SONGS = [
   {
     id: 1,
@@ -56,6 +60,13 @@ const SONGS = [
     artist: 'Alec Benjamin',
     cover: olderCover,
     audio: olderAudio,
+  },
+  {
+    id: 6,
+    title: 'Co2',
+    artist: 'Riya Chheda',
+    cover: co2Cover,
+    audio: co2Audio,
   },
 ];
 
