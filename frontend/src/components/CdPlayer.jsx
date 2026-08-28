@@ -64,7 +64,7 @@ const SONGS = [
   {
     id: 6,
     title: 'Co2',
-    artist: 'Riya Chheda',
+    artist: 'Prateek Kuhad',
     cover: co2Cover,
     audio: co2Audio,
   },
