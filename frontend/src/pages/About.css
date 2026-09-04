@@ -257,7 +257,7 @@
   padding: 44px 0 64px;
 }
 
-.inspiration-intro > p,
+.inspiration-intro>p,
 .inspiration-label {
   margin: 0;
   color: var(--theme-color);
@@ -297,7 +297,7 @@
   border-top: 1px solid #30302d;
 }
 
-.inspiration-list > div {
+.inspiration-list>div {
   display: grid;
   grid-template-columns: minmax(190px, .72fr) minmax(0, 1.2fr);
   gap: 48px;
@@ -598,7 +598,7 @@
     padding: 34px 0 46px;
   }
 
-  .inspiration-intro > p {
+  .inspiration-intro>p {
     margin-bottom: 20px;
   }
 
@@ -618,7 +618,7 @@
     padding: 0 0 15px;
   }
 
-  .inspiration-list > div {
+  .inspiration-list>div {
     display: block;
     padding: 17px 0 19px;
   }
@@ -651,7 +651,7 @@
     font-size: 15px;
   }
 
-  .story-body p + p {
+  .story-body p+p {
     margin-top: 22px;
   }
 
@@ -693,4 +693,15 @@
   .about-footer {
     font-size: 9px;
   }
+}
+
+/* ── To Be Continued Image ── */
+.tbc-image {
+  display: block;
+  max-width: 700px;
+  width: 85%;
+  margin: 3rem auto 1.5rem;
+  opacity: 0.9;
+  pointer-events: none;
+  user-select: none;
 }

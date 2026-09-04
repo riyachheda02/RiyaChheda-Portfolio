@@ -57,12 +57,20 @@
 .reveal-scale {
   opacity: 0;
   transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.reveal-left  { transform: translateX(-60px); }
-.reveal-right { transform: translateX(60px); }
-.reveal-scale { transform: scale(0.8); }
+.reveal-left {
+  transform: translateX(-60px);
+}
+
+.reveal-right {
+  transform: translateX(60px);
+}
+
+.reveal-scale {
+  transform: scale(0.8);
+}
 
 .reveal-left.is-visible,
 .reveal-right.is-visible,
@@ -72,8 +80,13 @@
 }
 
 /* Stagger: middle gets 0.2s delay, bottom 0.4s */
-.not-found-middle.reveal-scale { transition-delay: 0.1s; }
-.not-found-bottom.reveal-right { transition-delay: 0.25s; }
+.not-found-middle.reveal-scale {
+  transition-delay: 0.1s;
+}
+
+.not-found-bottom.reveal-right {
+  transition-delay: 0.25s;
+}
 
 .not-found-top {
   text-align: left;
@@ -105,7 +118,7 @@
   font-size: clamp(150px, 22vw, 340px);
   font-weight: 900;
   line-height: 1;
-  color: #1a1a1a; 
+  color: #1a1a1a;
   -webkit-text-stroke: 2px #333330;
   margin: 0;
   letter-spacing: -0.05em;
@@ -129,8 +142,15 @@
 }
 
 @keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.2; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.2;
+  }
 }
 
 /* ── Custom Cursor Follower ── */
@@ -144,7 +164,7 @@
   opacity: 0;
   transform: translate(-50%, -100%) scale(0.8);
   transition: opacity 0.25s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
 .favv-visible {
@@ -194,8 +214,8 @@
   border-radius: 12px;
   filter: saturate(0.85);
   transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
-              filter 0.35s ease,
-              box-shadow 0.35s ease;
+    filter 0.35s ease,
+    box-shadow 0.35s ease;
 }
 
 .drawing-item:hover .drawing-img {
@@ -293,4 +313,15 @@
   .playground-footer {
     font-size: 9px;
   }
+}
+
+/* ── To Be Continued Image ── */
+.tbc-image {
+  display: block;
+  max-width: 700px;
+  width: 85%;
+  margin: 3rem auto 1.5rem;
+  opacity: 0.9;
+  pointer-events: none;
+  user-select: none;
 }

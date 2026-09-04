@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect, useCallback } from 'react';
 import './Playground.css';
 import favVideo from '../assets/FAVV.mp4';
 import CdPlayer from '../components/CdPlayer.jsx';
+import tobeContinued from '../assets/tobecontinued.png';
 
 // Every supported image placed in this folder is included in the gallery automatically.
 const drawingModules = import.meta.glob('../assets/drwaing/*.{jpeg,jpg,png,webp}', {
@@ -64,7 +65,7 @@ function Playground() {
         </div>
 
         <div className="not-found-bottom">
-          <p 
+          <p
             className="blinking-text"
             onMouseEnter={() => setCursorVisible(true)}
             onMouseLeave={() => setCursorVisible(false)}
@@ -92,9 +93,12 @@ function Playground() {
 
       <p className="playground-goodbye"><i>yes, i did all of these...😌</i></p>
 
+
       {/* CD Jukebox Music Player */}
       <CdPlayer />
 
+      <img src={tobeContinued} alt="To be continued..." className="tbc-image" />
+      
       <footer className="playground-footer">
         <a href="#/">Back to Home</a>
         <span>Riya Chheda / 404 ERROR PAGE</span>
