@@ -27,7 +27,7 @@ const projects = [
   {
     id: 'icon-moto-sports',
     lines: ['CONTACT'],
-    comment: ['Still', ' Here  ']
+    comment: ['Still', ' Here:)  ']
   },
 ];
 
