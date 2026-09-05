@@ -55,11 +55,11 @@ function About() {
 				<div className="story-copy">
 					<div className="story-body">
 						<p>
-							Hii...<i>I'm Riya</i>, a Computer Engineering student passionate about building thoughtful software and turning ideas into real products. I enjoy backend development, application architecture, and designing systems that are functional, scalable, and user-focused. I'm always looking for opportunities to learn, experiment, and build something better than I did yesterday.
+							Hii...<i>I'm Riya</i>, a Engineering student passionate about building thoughtful software and turning ideas into real products. I enjoy backend development, application architecture, and designing systems that are functional, scalable, and user-focused. I'm always looking for opportunities to learn, experiment, and build something better than I did yesterday.
 						</p>
 						<p><i>
 							If you came here for the professional introduction... that's it.
-							If you're curious about the human behind the portfolio, here's the rest of the story. :)</i>
+							If you're curious about the human behind the portfolio, here's the rest of the story:)</i>
 						</p>
 						<button
 							className="read-more-button"
@@ -84,12 +84,12 @@ function About() {
 							<p>Somewhere along the way, I realized my favorite part of software wasn't the finished application it was the process of building it. Breaking an idea into features, connecting all the moving parts, designing the flow, and then slowly turning that mess of notes into a working application. Coding is just one part of that process the fun begins much earlier.</p>
 							<p>
 
-								Computer Engineering wasn't a childhood dream, though. If you had asked my younger self, I probably would've said I wanted to become an animator. I spent more time drawing, watching anime, reading manga and Webtoons, making random crafts, and creating things than doing... well, anything productive. (Sleeping also deserves an honorable mention.)</p>
+								Engineering wasn't a childhood dream, though. If you had asked my younger self, I probably would've said I wanted to become an animator. I spent more time drawing, watching anime, reading manga and Webtoons, making random crafts, and creating things than doing... well, anything productive. (Sleeping also deserves an honorable mention:))</p>
 							<p>
 
-								Somewhere between making digital art on my laptop and being surrounded by engineers in my family, engineering started to feel like the right place for me—even if I didn't realize it at the time.
+								Somewhere between making digital art on my laptop and being surrounded by engineers in my family, engineering started to feel like the right place for me even if I didn't realize it at the time.
 							</p>
-							The funny part? I didn't choose Computer Engineering because I had a perfect plan. I chose it because I genuinely had no idea what else to choose. Turns out, sometimes the most unplanned decisions work out surprisingly well.
+							The funny part? I didn't choose Engineering because I had a perfect plan. I chose it because I genuinely had no idea what else to choose. Turns out, sometimes the most unplanned decisions work out surprisingly well.
 							<p>
 								Over the last few years, I've discovered that I enjoy building products more than just writing code. I like thinking about architecture, backend development, feature planning, and solving problems that make an application feel complete. If I ever spend three hours staring at a whiteboard instead of writing code... I'm probably having fun.
 							</p>
@@ -109,7 +109,7 @@ function About() {
 								Right now, I'm still learning. The future honestly scares me a little, and strangely enough, that's what keeps me moving. I want to build better products, become a better engineer than I was yesterday, and keep exploring everything that catches my curiosity.
 							</p>
 							<p>
-								One day, I'd love to work at Google<i>(*Manifesting*)</i>. And if life decides to surprise me, maybe I'll also publish the novel—or Webtoon—that has been living in my notes for years.
+								One day, I'd love to work at Google<i>(*Manifesting:)*)</i>. And if life decides to surprise me, maybe I'll also publish the novel—or Webtoon—that has been living in my notes for years.
 							</p>
 							<p>
 								Until then, you'll probably find me building something, learning something new... or wondering why my code worked yesterday but not today.
