@@ -38,7 +38,7 @@ const projects = [
     name: 'FocusForge',
     status: 'Work in progress',
     description: 'My diploma major project: a focused productivity space for planning, tracking, and doing meaningful work.',
-    technologies: ['React', 'Node.js', 'Express', 'MongoDB'],
+    technologies: ['React', 'Node.js', 'Express', 'Firebase'],
     image: focusForgeImage,
     repoUrl: '', // Paste the FocusForge repository URL here.
   },
